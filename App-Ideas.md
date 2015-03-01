@@ -19,7 +19,7 @@ If you have an idea, please add it to the list no need to break it down into fea
    * Use Github Webhooks ([git-at-me](https://github.com/jgable/git-at-me)) to compile a summary of commits/PR/issues for a specified time range
 * Way to specify a path for receiving REST data
    * Have a server POST data to a ghost path that the app can then store and use (like usage statistics every 2 hours from a server, or to save/retrieve ratings of posts)
-   * To save/retrieve meta information used to navigate blog posts in a non-standard (i.e. not by date or category) way
+   * To provide a parallel REST API for meta information used to navigate blog posts in a non-standard way (i.e. not by date or category)
 * Hook into the login process to add 2FA
    * https://ghost.org/forum/plugins/877-two-factor-auth/
 * Hook into existing routes
@@ -100,4 +100,3 @@ As an interim, until the `{{comments}}` helper becomes widely used, the theme mi
 * User visits the app settings screen, enters their shortname and presses save
 * This causes the app to register its filters and helpers, as they are now usable.
 * Any restarts of Ghost will cause the app to be reactivated, and activating will now trigger filters and helpers to be registered because the shortname is now present
-
