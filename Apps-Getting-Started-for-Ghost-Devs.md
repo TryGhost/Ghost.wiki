@@ -75,6 +75,15 @@ MyApp = App.extend({
 
 The array syntax can be used to provide an optional priority, the default is 5.
 
+**Note:** Permissions should be added to `package.json`
+
+```
+    "ghost": {
+        "permissions": {
+            "filters": ["ghost_head", "ghost_foot"]
+        }
+    }
+```
 ### Installing
 
 Open up your database, and add the name of your app to `activeApps` in the settings table. 
