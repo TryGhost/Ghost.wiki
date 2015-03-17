@@ -97,7 +97,7 @@ The line `parentApp.use(ghostServer.config.paths.subdir, ghostServer.rootApp);` 
 
 ### Decide where the `content/` directory should exist
 
-By default Ghost will use the `content/` directory that exists inside the module.  To modify where Ghost's `content/` directory should exist you can pass in a JSON object into the `ghost()` function.  For sake of easy maintenance you can also pass in a JSON file:
+By default Ghost will use the `content/` directory that exists inside the module.  To modify where Ghost's `content/` directory should exist you can pass in a JS object into the `ghost()` function.  For sake of easy maintenance you can also pass in a JSON file:
 
   ```
 ghost({
