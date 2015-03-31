@@ -65,7 +65,7 @@ The concept of the first or `front` page of a channel may need to be addressed m
 #### A Note on Next/Prev:
 Channels make clear the need for us to enhance the 'prev and next post' feature, so that we can always provide this within the current channel, rather than always being scoped to the Index channel. This would require us to maintain some state about which channel we are coming from when viewing a post, and the best way to maintain this sort of state is via the URL.
 
-When viewing a post inside of a channel, we should get the URL `/path/to/channel/path/to/ost/`. The canonical URL for the post should always be just `/path/to/post/`. The urlFor functionality in Ghost would need updating to take the channe/context into account properly. 
+When viewing a post inside of a channel, we should get the URL `/path/to/channel/path/to/post/`. The canonical URL for the post should always be just `/path/to/post/`. The urlFor functionality in Ghost would need updating to take the channe/context into account properly. 
 
 ## Customising Default Channels
 
