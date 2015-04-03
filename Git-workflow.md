@@ -28,7 +28,7 @@ Changes should adhere to our [coding standards](Code-standards), commit messages
 
 ## Notes on writing good commit messages
 ##### Commit Messages
-* The first line of your commit message should be a short (80 chars) public description of what you have achieved with the commit. This is what appears in the change log. 
+* The first line of your commit message should be a short (80 chars) public description of what you have achieved with the commit. This is important because it's what appears in the Ghost change log. 
 * Leave a blank line after the first line.
 * The 3rd line should reference the issue with `issue #000` if you just want to mention an issue or `closes #000` if your commit closes an issue. If you don't have an issue to reference or close, think carefully about whether you need to [raise one](https://github.com/TryGhost/Ghost/blob/master/CONTRIBUTING.md#raising-issues) before opening a PR.
 * Use bullet points on the following lines to explain what your changes achieve and in particular why you've used your approach.
@@ -46,6 +46,8 @@ closes #292
 ```
 
 See [the original](https://github.com/TryGhost/Ghost/commit/6dd753212f1b143f0e6729010ff14b914f1bf576).
+
+If you need to update your existing commit message, you can do this by running `git commit --amend` on your branch. 
 
 ## Submitting Pull Requests
 
@@ -94,8 +96,16 @@ Now submit your PR with all the latest changes from master and a nice clean hist
 
 ### Updating a Pull Request
 
-If your PR has fallen behind and can't be merged cleanly, just re-do the steps above (pull from master, rebase your branch), then force push to your branch using `git push -f origin my-feature-branch`. This will update the PR commits. Of course, never force push to any branch you have shared with others & be very careful about what you force push.
+If your PR has fallen behind the master branch and can't be merged cleanly, just re-do the steps above (pull from master, rebase your branch), then force push to your branch using `git push -f origin my-feature-branch`. This will update the PR commits. Of course, never force push to any branch you have shared with others & be very careful about what you force push.
 
+### Fixing up Code Style / Tests
+
+If you've made a PR that needs a quick fix for code style or tests, the easiest way to do this and end up with a single commit is:
+
+- make your changes
+- use `git add` to stage your changes
+- run `git commit --amend` to add these changes to your existing commit
+- then force push to your branch using `git push -f origin my-feature-branch`
 Thanks!
 
 *Note:* - this is my (@ErisDS') way of getting everything neat and tidy, you may have another, as long as the result is nice easy-to-merge PRs.
