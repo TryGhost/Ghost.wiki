@@ -168,26 +168,15 @@ You may also see [Investigation] which is our equivalent of a spike. It usually 
 
 ### Pull Requests
 
-Pull requests (PRs) for Ghost tend to fall into four loose categories:
+Pull requests (PRs) for Ghost tend to fall into a few loose categories:
 
-1. Works in progress - something that is partly finished, or may have a problem and hasn't been worked on in a while. These are marked with [WIP].
-2. PRs marked [Docs] are PRs to the `gh-pages` branch which include general updates / fixes to docs.ghost.org.
-3. [Translations :/??] indicates that this is a PR to the gh-pages branch which contains translations for a given language. These are often long-lived PRs.
-4. Everything else is a standard PR waiting to be merged.
-
-There is a Chrome Extension available that will filter the PRs into those Groups, which is useful if you find the docs PRs clutter your view: https://github.com/ErisDS/ghost-github-chrome-extension *note:* it doesn't work very well when there are a LOT of PRs :( but it's open source! So please feel free to fix it :)
-
-PRs generally get assigned to either @ErisDS or @sebgie who will test the PR and make sure it is ready to be merged.
+- Works in progress - something that is partly finished, or may have a problem and hasn't been worked on in a while. These are marked with [WIP].
+- [Translations :/??] indicates that this is a PR to the gh-pages branch which contains translations for a given language. These are often long-lived PRs.
+- Everything else is a standard PR waiting to be merged.
 
 ### Milestones
 
-The [milestones](https://github.com/TryGhost/Ghost/milestones) page in GitHub lists out all the milestones with open issues against them, in order of delivery date. Ghost milestones are usually tied to minor version releases for Ghost, such as 0.5 or 0.6 which means the milestone page closely mirrors our [Roadmap](https://github.com/TryGhost/Ghost/wiki/Roadmap). 
-
-![milestones](http://puu.sh/7bzhv.png)
-
-Sometimes we also run side projects which have a milestone to keep all the issues together, such as the current [Ember.js](https://github.com/TryGhost/Ghost/issues?milestone=17&state=open) project.
-
-
+For more information, see the section on [backlogs](https://github.com/TryGhost/Ghost/wiki/Roadmap#github-backlogs) on the [Roadmap](https://github.com/TryGhost/Ghost/wiki/Roadmap) page
 
 <img alt="labels" src="http://puu.sh/7bBlE.png" align="left" />
 
