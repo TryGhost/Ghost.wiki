@@ -99,6 +99,7 @@ More documentation on this coming soon, in the meantime, check out these example
 - [local-file-store](https://github.com/TryGhost/Ghost/blob/0304816/core/server/storage/local-file-store.js) (Ghost's default) saves images to the local filesystem
 - [http-store](https://gist.github.com/ErisDS/559e11bf3e84b89a9594) passes image requests through to an HTTP endpoint
 - [s3-store](https://github.com/muzix/ghost-s3/blob/master/index.js) (not yet updated for Ghost 0.6) saves to amazon S3
+- [qn-store](https://github.com/Minwe/qn-store) saves to [Qiniu storage](http://www.qiniu.com/)
 
 ## Planned Changes
 
