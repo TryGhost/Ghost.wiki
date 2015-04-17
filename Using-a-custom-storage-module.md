@@ -101,6 +101,7 @@ More documentation on this coming soon, in the meantime, check out these example
 - [s3-store](https://github.com/muzix/ghost-s3/blob/master/index.js) saves to amazon S3
 - [qn-store](https://github.com/Minwe/qn-store) saves to [Qiniu storage](http://www.qiniu.com/)
 - [ghost-cloudinary-store](https://github.com/sethbrasile/ghost-cloudinary-store) saves to [Cloudinary](http://cloudinary.com/)
+- [upyun-ghost-store](https://github.com/sanddudu/upyun-ghost-store) saves to [Upyun](https://www.upyun.com)
 
 ## Planned Changes
 
