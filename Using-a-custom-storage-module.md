@@ -100,6 +100,7 @@ More documentation on this coming soon, in the meantime, check out these example
 - [http-store](https://gist.github.com/ErisDS/559e11bf3e84b89a9594) passes image requests through to an HTTP endpoint
 - [s3-store](https://github.com/muzix/ghost-s3/blob/master/index.js) saves to amazon S3
 - [qn-store](https://github.com/Minwe/qn-store) saves to [Qiniu storage](http://www.qiniu.com/)
+- [ghost-cloudinary-store](https://github.com/sethbrasile/ghost-cloudinary-store) saves to [Cloudinary](http://cloudinary.com/)
 
 ## Planned Changes
 
