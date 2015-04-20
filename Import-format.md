@@ -153,5 +153,27 @@ All users are given the role of `author` by default. If you want to specify diff
 ### Importing Images
 
 Ghost can import images which match any of the formats [accepted by the API](https://github.com/TryGhost/Ghost/blob/master/core/server/config/index.js#L188). Multiple images can be imported with a zip file. 
-When uploading a zip which includes both images and a JSON file, the relative path to the images from the JSON should match any relative path used inside the JSON data. Ghost will then attempt to update the image paths in the content of the JSON such that they will continue to work after importing.
+When uploading a zip which includes both images and a JSON or markdown file, the relative path to the images from the JSON should match any relative path used inside the JSON/markdown data. Ghost will then attempt to update the image paths in the content of the JSON/markdown such that they will continue to work after importing.
 
+E.g. If your JSON or markdown contains an image path like `/images/my-image.jpg` then ensure there is a directory called `images` inside the zip file, next to the JSON/markdown files, which contains your `my-image.jpg` file, and the import should keep images in tact.
+
+### Importing Markdown
+
+Ghost can import markdown files and convert them into posts. Ghost expects the markdown files to have a name like:
+
+`status-year-month-day-slug.markdown`
+
+E.g.
+
+`published-2015-04-01-april-fools.markdown`
+
+If the post is published, the date provided will be used as the publish date. The slug will be used as the URL for the post.
+
+The content of the file will be used as the content of the post, with the following special rules:
+
+- If the first thing in the post is markdown for an image (e.g. `![](my/image/url.jpg)`, this will be used as the posts cover image.
+- If the first thing in the post, or the second thing after an image, is a level 1 heading (e.g. `# My heading`) this will be used as the posts title (falls back to the slug).
+
+Images can be imported with markdown files by including them together inside a zip file and ensuring the relative paths matched, as explained above.
+
+You can import multiple markdown files inside a single zip.
