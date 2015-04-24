@@ -188,7 +188,7 @@ ID of the post you would like to retrieve.
 
  Admin         | Editor         | Author          | NoAuth 
 ---------------|----------------|-----------------|---------------
-read all posts | read all posts | read posts with status `published` <br> or that were created by the user | read posts with status `published
+read all posts | read all posts | read posts with status `published` <br> or that were created by the user | read posts with status `published`
 
 
 
