@@ -29,6 +29,7 @@ Here's a quick list of the most useful pages:
 
 * [JSON format](wiki/import-format) (for imports/exports)
 * [Using Ghost as an npm module](wiki/Using-Ghost-as-an-NPM-module)
+* [Using a custom storage module](https://github.com/TryGhost/Ghost/wiki/Using-a-custom-storage-module)
 
 **Product vision:**
 
