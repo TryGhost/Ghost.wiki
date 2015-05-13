@@ -6,10 +6,6 @@ We have a list of features that we plan to implement which is as long as a goril
 
 See: https://github.com/TryGhost/Ghost/wiki/What-makes-it-into-Ghost-core%3F
 
-### Where is the dashboard?
-
-The dashboard is one of the most ambitious planned feature for Ghost. It is essentially an entire web application all on its own, supporting many many smaller web applications. It is going to take considerable time and resource to implement, however the dashboard will only provide value once it is possible to add apps to Ghost, and integrate with 3rd party services. In short, it'll be ready when it's ready, but we are committed to delivering it before Ghost hits v1.0.
-
 ---
 
 ## Planned Projects
@@ -28,9 +24,6 @@ Ghost is currently pretty much UK-based English-language only, and has barely an
 
 A project to redesign and rebuild the Ghost editor is planned to take place before we ship Ghost 1.0, replacing the current iteration with a new component which doesn't depend on different markdown interpretations, which is easily extensible and which works as well on mobile as it does on desktop.
 
-#### Dashboard
-
-The Dashboard project encompasses creating the dashboard framework, building the default Widgets which live within it, and creating all of the tools needed for apps to register and define their own widgets. It is an advanced one-page javascript application all of its own, and will likely be built in Ember or Angular, rather than Backbone. The dashboard project is scheduled to be planned and begin during the 0.5 milestone, but is not expected to ship until later.
 
 ---
 
