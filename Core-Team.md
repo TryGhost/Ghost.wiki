@@ -2,6 +2,16 @@ The Core Team is a new concept for Ghost. The Core Team is a small (but growing)
 
 The purpose of the Core Team is not to reinforce people's self-worth, it is to further the Ghost project by getting good code into the codebase with the minimum of fuss (adapted from [Producing Open Source Software](http://producingoss.com/en/committers.html#choosing-committers) by Karl Fogel).
 
+### Who are the Core Team?
+
+* Hannah: https://github.com/erisds (Ghost Foundation)
+* John: https://github.com/johnonolan (Ghost Foundation)
+* Sebastian: https://github.com/sebgie (Ghost Foundation)
+* Matt: https://github.com/novaugust
+* Jason: https://github.com/jaswilli
+* David B: https://github.com/dbalders 
+
+
 ### What makes a great Core Team member?
 
 First and foremost, a Core Team member must demonstrate good judgement. This means having humility, being open to feedback and changing their mind, knowing the limits of their abilities and being able to communicate all of these things such that it is noticed. Good judgement is what produces trust, not quality, quantity or pure technical skill.
@@ -12,7 +22,7 @@ As ambassadors of the Ghost project it is very important that these are people w
 
 ### What does it mean to be a Core Team member?
 
-When a Core Team member accepts their invitation to join, they agree to uphold our [contribution](https://github.com/TryGhost/Ghost/blob/master/CONTRIBUTING.md), [community]() (link needed) and [product](https://github.com/TryGhost/Ghost/wiki/What-makes-it-into-Ghost-core%3F) guidelines, to dedicate some of their free time to taking part in triaging, code reviewing and providing feedback and also to mentor new contributors.
+When a Core Team member accepts their invitation to join, they agree to uphold our [contribution](https://github.com/TryGhost/Ghost/blob/master/CONTRIBUTING.md), [community](https://ghost.org/about/guidelines/) and [product](https://github.com/TryGhost/Ghost/wiki/What-makes-it-into-Ghost-core%3F) guidelines, to dedicate some of their free time to taking part in triaging, code reviewing and providing feedback and also to mentor new contributors.
 
 Core Team members are model contributors, who lead by example. To be effective in this role, they are granted commit rights on the main repositories, moderator rights on the forum, and the ability to manage the [public roadmap](https://trello.com/b/EceUgtCL/ghost-roadmap). They will also be given a direct line of communication with Ghost Staff via slack guest accounts, so that help and advice is always on hand.
 
