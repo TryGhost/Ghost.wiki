@@ -96,7 +96,8 @@ If your database is not huge, you can easily modify it like so:
 
 * Open the exported .json file with a text editor
 
-* Replace `"key":"activeApps","value":"[]"` with `"key":"activeApps","value":"[\"example-app\"]"`
+* Replace `"key":"activeApps","value":"[]"`  
+  with `"key":"activeApps","value":"[\"example-app\"]"`
 
 * SETTINGS > Labs > Import
 
