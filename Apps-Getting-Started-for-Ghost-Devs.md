@@ -90,6 +90,16 @@ Open up your database, and add the name of your app to `activeApps` in the setti
 
 For example, if your app's folder name is `example-app`, the value of `activeApps` should be `["example-app"]`. Double quotes are required.
 
+If your database is not huge, you can easily modify it like so:
+
+* SETTINGS > Labs > Export
+
+* Open the exported .json file with a text editor
+
+* Replace `"key":"activeApps","value":"[]"` with `"key":"activeApps","value":"[\"example-app\"]"`
+
+* SETTINGS > Labs > Import
+
 Once added, restart Ghost and your app will be installed & loaded.
 
 ### Changelog
