@@ -50,7 +50,7 @@ module.exports = MyApp;
 
 #### Proxy
 
-The proxy object is available inside any lifecycle function as `this.ghost` for example you could do the following in the activate method and see the title 'Welcome to Ghost' output on startup.
+The proxy object is available inside any lifecycle function as `this.ghost`. For example you could do the following in the activate method and see the title 'Welcome to Ghost' output on startup:
 
 ```
 this.ghost.api.posts.read(1).then(function (post) {
@@ -84,6 +84,22 @@ The array syntax can be used to provide an optional priority, the default is 5.
         }
     }
 ```
+
+#### Handlebars helpers
+
+There is no special syntax available for handlebar helpers (see https://github.com/TryGhost/Ghost-App/issues/14), so use the proxy object like so:
+
+```
+activate: function () {
+    console.log('MyApp: activate()');
+    this.ghost.helpers.register('my_helper', this.handleMyHelper);
+}
+
+handleMyHelper: function() {
+    return('foo bar baz');
+}
+```
+
 ### Installing
 
 Open up your database, and add the name of your app to `activeApps` in the settings table. 
