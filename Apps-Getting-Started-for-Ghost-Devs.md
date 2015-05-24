@@ -50,10 +50,10 @@ module.exports = MyApp;
 
 #### Proxy
 
-The proxy object is available inside any lifecycle function as `this.app` for example you could do the following in the activate method and see the title 'Welcome to Ghost' output on startup.
+The proxy object is available inside any lifecycle function as `this.ghost` for example you could do the following in the activate method and see the title 'Welcome to Ghost' output on startup.
 
 ```
-this.app.api.posts.read(1).then(function (post) {
+this.ghost.api.posts.read(1).then(function (post) {
     console.log(post.title);
 });
 ```
