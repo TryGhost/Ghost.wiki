@@ -99,6 +99,8 @@ If your database is not huge, you can easily modify it like so:
 * Replace `"key":"activeApps","value":"[]"`  
   with `"key":"activeApps","value":"[\"example-app\"]"`
 
+* SETTINGS > Labs > Delete all Content
+
 * SETTINGS > Labs > Import
 
 _(TODO: Confirm that this brute force procedure does not have undesired side effects!)_
