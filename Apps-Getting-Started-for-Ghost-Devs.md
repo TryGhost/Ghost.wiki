@@ -101,6 +101,8 @@ If your database is not huge, you can easily modify it like so:
 
 * SETTINGS > Labs > Import
 
+_(TODO: Confirm that this brute force procedure does not have undesired side effects!)_
+
 Once added, restart Ghost and your app will be installed & loaded.
 
 ### Changelog
