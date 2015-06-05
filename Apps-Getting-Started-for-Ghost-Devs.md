@@ -121,6 +121,8 @@ If your database is not huge, you can easily modify it like so:
 
 _(TODO: Confirm that this brute force procedure does not have undesired side effects!)_
 
+Or, if you prefer something pointy-clicky: ["the DB Browser for SQLite"](http://sqlitebrowser.org/)
+
 Once added, restart Ghost and your app will be installed & loaded.
 
 ### Changelog
