@@ -91,7 +91,7 @@ In this snippet there are two express instances - `parentApp` can be your own ex
 
 The line `parentApp.use(ghostServer.config.paths.subdir, ghostServer.rootApp);` mounts Ghost on a subdirectory inside the existing express app.
 
-`ghostServer.config.paths.subdir` contains the subdirectory specified via the URL in `config.js` alternatively you can pass in any valid path string.
+`ghostServer.config.paths.subdir` contains the subdirectory specified via the `url` property in `config.js`. For example, configuring `url` as `http://localhost:2368/blog` will run Ghost under `/blog`. The `subdir` property `ghostServer.config.paths.subdir` will be derived from `url` and equal `/blog`.
 
 **Note:** If you pass an express instance to `ghostServer.start` which has not had the Ghost `rootApp` mounted on it (i.e. you haven't called `.use()`), then `ghostServer` will still start a server but it will not have Ghost's functionality.
 
