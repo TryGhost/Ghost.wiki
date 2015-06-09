@@ -7,7 +7,7 @@ This is super-duper simple using [Homebrew](http://brew.sh/)
 
 #### Phantomjs:
 
-`brew update && brew install phantomjs198`
+`brew update && brew install phantomjs`
 
 #### Casperjs:
 
