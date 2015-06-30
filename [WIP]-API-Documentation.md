@@ -59,6 +59,25 @@ When using the API via a method call, both types of parameters are provided in t
 
 E.g `GET /posts/2/` becomes `posts.read({id: 2})` and `GET /posts/?limit=5` becomes `posts.read({limit: 5})`.
 
+### Errors
+
+The response format for errors is an `errors` top level key, which contains an array of error objects. 
+
+Each error object must contain a message and an `errorType`
+
+When returned over HTTP, the HTTP status code matches the error type, E.g. the following response would have a `404` status code:
+
+```
+{"errors":
+  [
+    {
+      "message":"Post not found",
+      "errorType":"NotFoundError"
+    }
+  ]
+}
+```
+
 ## Endpoints
 
 ### Posts
