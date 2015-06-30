@@ -20,7 +20,7 @@ The majority of this document talks about using the Ghost API via HTTP. Ghost's 
 
 Ghost's API is RESTful:
 
-- HTTP verbs mapped to BREAD actions 
+- HTTP verbs are mapped to BREAD actions 
 - Endpoints represent resources and are therefore always nouns
 - When adding or editing (POST/PUT) an object representing the full resource is sent as the request body
 - HTTP error codes are used correctly as often as possible
