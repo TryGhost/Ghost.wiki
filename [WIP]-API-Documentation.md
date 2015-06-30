@@ -4,10 +4,60 @@
 
 Skip to:
 
+* [Design](#design)
 * [Endpoints](#endpoints)
-* [Post](#post)
-* [Tag](#tag)
-* [User](#user)
+  * [Post](#post)
+  * [Tag](#tag)
+  * [User](#user)
+
+## Design
+
+Ghost's JSON API was originally designed to loosely follow the [JSON-API](http://jsonapi.org/) spec, back before the spec reached 1.0. However, the specialist requirements of Ghost's API means that the JSON-API response format is not a good fit and so the two have diverged heavily. The following section attempts to quantify the key principles we hold to in our API design.
+
+The majority of this document talks about using the Ghost API via HTTP. Ghost's API can also be consumed in `method call` form, and has several abstractions, including the `{{#get}}` helper used in themes. The core API is identical in all cases.
+
+### RESTful
+
+Ghost's API is RESTful:
+
+- HTTP verbs mapped to BREAD actions 
+- Endpoints represent resources and are therefore always nouns
+- When adding or editing (POST/PUT) an object representing the full resource is sent as the request body
+- HTTP error codes are used correctly as often as possible
+- There is inconsistency in the API with regard to singular vs plural forms of the resource names
+- The API does not currently support PATCH or partial edits of any kind
+
+E.g. Creating a new tag would be done with `POST /tags/
+
+- HTTP calls can also be made internally using a method call (also available to internal apps via a proxy which handles authorisation). 
+
+For method calls, HTTP verbs are mapped to BREAD functions:
+
+E.g. `GET /tags/` can be called internally as `tags.browse()`
+
+- The first argument to any method should be the same as the request body over HTTP, if there is one.
+- The last argument to any method should be the parameters, structured as a JSON object.
+- There can be at most two arguments.
+
+E.g. `GET /tags/3/` called internally would be `tags.read({id: 3})`
+
+### Request/Response Format
+
+All requests and responses in the API use JSON to send and receive data. 
+
+The JSON always has a top level key which either matches the resource of the endpoint being sent/received from, or it has a top level `errors` key. The response may also return a `meta` key with extra information.
+
+Top level `errors` or resources keys e.g. `posts` always contain an array of objects, even if there is a single object being sent or received.
+
+The top level `meta` key contains an object with several sub-keys including pagination.
+
+### Parameters
+
+Parameters can be sent to the API over HTTP in two forms: URL and query. URL parameters are included in the endpoint E.g. `GET /posts/2/` includes an `id` parameter. Query parameters are included in the query string E.g. `GET /posts/?limit=5`. 
+
+When using the API via a method call, both types of parameters are provided in the `options` object, which is always the last argument passed to the function.
+
+E.g `GET /posts/2/` becomes `posts.read({id: 2})` and `GET /posts/?limit=5` becomes `posts.read({limit: 5})`.
 
 ## Endpoints
 
