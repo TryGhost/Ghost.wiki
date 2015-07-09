@@ -45,4 +45,4 @@ If you're a developer looking for the official developer documentation for thing
 
 If you're a user looking for information on installing, configuring and using Ghost, you'll find all those details in our user documentation at [support.ghost.org](http://support.ghost.org). 
 
-If you're looking for a helping hand the best place is the [Ghost forum](https://ghost.org/forum), where the Ghost staff & community are all on hand to answer your queries and you can also get help on our IRC channel, which is #ghost on freenode.org.
+If you're looking for a helping hand the best place is the [Ghost slack team](https://ghost.org/slack), where the Ghost staff & community are all on hand to answer your queries.
