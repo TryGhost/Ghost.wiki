@@ -1,7 +1,7 @@
 Contents of this page:
 
 * [Quick Summary](#quick-summary)
-* [Notes on writing good commit messages](#Notes-on-writing-good-commit-messages)
+* [Notes on writing good commit messages](#notes-on-writing-good-commit-messages)
 * [Submitting Pull Requests](#submitting-pull-requests)
 * [Working with issues](#working-with-issues)
 * [Branching Strategy](#branching-strategy)
