@@ -102,6 +102,7 @@ More documentation on this coming soon, in the meantime, check out these example
 - [qn-store](https://github.com/Minwe/qn-store) saves to [Qiniu storage](http://www.qiniu.com/)
 - [ghost-cloudinary-store](https://github.com/sethbrasile/ghost-cloudinary-store) saves to [Cloudinary](http://cloudinary.com/)
 - [upyun-ghost-store](https://github.com/sanddudu/upyun-ghost-store) saves to [Upyun](https://www.upyun.com)
+- [ghost-google-drive](https://github.com/robincsamuel/ghost-google-drive) saves to [Google drive](https://drive.google.com)
 
 ## Planned Changes
 
