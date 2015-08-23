@@ -1,6 +1,15 @@
 | Version No | Database Version | Date | Public? | 
 | ----------:| ----------------:|------|---------|
-| [0.5.8](https://github.com/TryGhost/Ghost/releases/tag/) | ? | 2014-12-?? | Y | 
+| [0.7.1](https://github.com/TryGhost/Ghost/releases/tag/0.7.1) | 004 | 2015-09-?? | Y | 
+| [0.7.0](https://github.com/TryGhost/Ghost/releases/tag/0.7.0) | 004 | 2015-08-?? | Y | 
+| [0.6.4](https://github.com/TryGhost/Ghost/releases/tag/0.6.4) | 003 | 2015-05-21 | Y | 
+| [0.6.3](https://github.com/TryGhost/Ghost/releases/tag/0.6.3) | 003 | 2015-05-14 | Y | 
+| [0.6.2](https://github.com/TryGhost/Ghost/releases/tag/0.6.2) | 003 | 2015-04-22 | Y | 
+| [0.6.1](https://github.com/TryGhost/Ghost/releases/tag/0.6.1) | 003 | 2015-04-22 | Y | 
+| [0.6.0](https://github.com/TryGhost/Ghost/releases/tag/0.6.0) | 003 | 2015-04-13 | Y | 
+| [0.5.10](https://github.com/TryGhost/Ghost/releases/tag/0.5.10) | 003 | 2015-03-09 | Y | 
+| [0.5.9](https://github.com/TryGhost/Ghost/releases/tag/0.5.9) | 003 | 2015-02-28 | Y | 
+| [0.5.8](https://github.com/TryGhost/Ghost/releases/tag/0.5.8) | 003 | 2015-01-12 | Y | 
 | [0.5.7](https://github.com/TryGhost/Ghost/releases/tag/0.5.7) | 003 | 2014-12-15 | Y | 
 | [0.5.6](https://github.com/TryGhost/Ghost/releases/tag/0.5.6) | 003 | 2014-12-04 | Y | 
 | [0.5.5](https://github.com/TryGhost/Ghost/releases/tag/0.5.5) | 003 | 2014-11-19 | Y | 
