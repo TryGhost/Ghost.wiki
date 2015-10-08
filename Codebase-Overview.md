@@ -56,7 +56,7 @@ The core directory is further split into four directories
 
 - Data Models (`/core/server/models/`): Access to the database uses bookshelf.js as ORM. Bookshelf enables the use of MySql, SQLite and postgreSQL via the knex query builder. The data models add data (author, created_by, ...) to the data objects that are finally saved to the database. As a rule of thumb, only operations that are related to data that is being stored should be executed within the data models.
 
-- Email (`/core/server/mail.js`): Email functionality in Ghost is implemented using the nodemailer module. Emails can be sent using the JSON API.
+- Email (`/core/server/mail/`): Email functionality in Ghost is implemented using the nodemailer module. Emails can be sent using the JSON API.
 
 - Config (`/core/server/config/`): Loads and validates the config file, and adds it to the base configuration which is then used throughout the server side code.
 
