@@ -100,3 +100,9 @@ As an interim, until the `{{comments}}` helper becomes widely used, the theme mi
 * User visits the app settings screen, enters their shortname and presses save
 * This causes the app to register its filters and helpers, as they are now usable.
 * Any restarts of Ghost will cause the app to be reactivated, and activating will now trigger filters and helpers to be registered because the shortname is now present
+
+
+--------
+### Quick Question / Poll / Mini Survey - App
+
+I'm finding more and more that I would just like to ask my readers a quick question or get feedback from friends/followers on Facebook or Twitter. It would be great to have a simple way to create these forms (markdown), view results in admin and also be able to post graphs and results to blog posts. It could also be used for free event or meet up registrations and mailing list subscriptions. Login (with Facebook, Twitter, Google) should be optional (forceable in admin) and feedback can be anonymous or using a temporary username.
