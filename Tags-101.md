@@ -57,6 +57,8 @@ With basic tag management out in the wild, here are the details of the advanced 
 
 ### The query helper 
 
+(Done)
+
 The query helper is currently being discussed on [GitHub](https://github.com/TryGhost/Ghost/issues/4439). This will make it possible to query the API directly and fetch a list of all tags with any filtering or other options provided by the API. Something like `{{#fetch "tags" limit="all"}}`
 
 As part of the tag management improvemens, we ought to consider whether the `{{tags}}` helper ought to be an alias for querying tags when used outside of the post scope.
@@ -64,6 +66,8 @@ As part of the tag management improvemens, we ought to consider whether the `{{t
 Opening up the API in this way is likely to result in a number of requests for additional behaviour in the tag and posts API, the most obvious of which is tag order...
 
 ### Tag order
+
+(Done)
 
 As mentioned earlier, we don't currently pay any attention to what order tags are output. There are a couple of 'orders' that I can imagine will be in high demand:
 
@@ -97,9 +101,13 @@ This means it's not possible to create post permalinks which contain a main cate
 
 ### URL settings
 
+(Partially done and in progress)
+
 All tag archives are currently output at the url `/tag/:tag_slug/`. This doesn't suit all blogs, and we want to make it possible to translate or otherwise change the `/tag/` part (as well as the `/author/` part of author URLs).
 
 ### New UI 
+
+(Done)
 
 Undoubtably at some point we'll want to completely rebuild the tag UI in the post editor, to make it more robust and flexible. This will be needed if we want to properly support tag ordering, primary tags, etc.
 
