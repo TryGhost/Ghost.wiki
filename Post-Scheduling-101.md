@@ -1,5 +1,19 @@
 Post Scheduling is probably the most glaring and heavily requested missing feature in Ghost. Post scheduling is particularly tricky to implement in a way that will be reliable across the many different environments on which Ghost gets installed. The following document outlines the features we want to implement, UI changes that are needed, technical considerations and limitations and the requirements for general scheduling. 
 
+### Contents:
+
+- [Scheduling features](#scheduling-features)
+- [Scheduling posts - Admin UI](#post-scheduling---admin-ui)
+- [Scheduling posts - Data Model](#posts-scheduling---data-model)
+- [Implementing scheduling](#implementing-scheduling)
+    - [Requirements](#requirements)
+    - [Solution Overview](#solution-overview)
+    - [The Scheduler](#the-scheduler)
+    - [The Cron](#the-cron)
+- [Scheduling strategies](#scheduling-strategies)
+- [Notes on Adapters](#notes-on-adapters)
+- [Notes on Post Queueing](#notes-on-post-queueing)
+
 ## Scheduling features
 
 #### Post Scheduling
@@ -15,7 +29,7 @@ In the near future, we also want to add the concept of post queueing: the abilit
 
 Other features which may depend on scheduling include sending reminders if you haven't written a post in a while, or sending out emails to subscribers. These features may be added to core or may be candidates for apps, either way, we will need to expose a generalised scheduling API to apps once they become a reality.
 
-## Scheduling Posts - Admin UI
+## Post Scheduling - Admin UI
 
 From a user interface perspective, scheduling posts will be a very small and simple change to begin with.
 
@@ -137,7 +151,7 @@ When responding with 200, the API should add Ghost’s usual `X-Cache-Invalidate
 
 The Post Scheduler will listen for the `post.scheduled`, `post.rescheduled` and `post.unscheduled` events. These translate neatly to add, edit and delete statements which can be provided to The Cron Adapter. Whenever a post is scheduled, rescheduled, or unscheduled a message needs to be sent to The Cron telling it which URI to ping and at what time.
 
-In addition to this, The Scheduler should provide a way for The Cron to request information about items which are scheduled - this is to allow The Cron to recover from failure. E.g. if Ghost is restarted The Cron may need to recreate all of its jobs. In this case the scheduler should respond with a list of URI and time pairs. In order to support a wide range of scheduling strategies (see [Scheduling Strategies]()), it would be useful to provide the ability to request items which are scheduled to happen within a time range.
+In addition to this, The Scheduler should provide a way for The Cron to request information about items which are scheduled - this is to allow The Cron to recover from failure. E.g. if Ghost is restarted The Cron may need to recreate all of its jobs. In this case the scheduler should respond with a list of URI and time pairs. In order to support a wide range of scheduling strategies (see [Scheduling Strategies](#scheduling-strategies)), it would be useful to provide the ability to request items which are scheduled to happen within a time range.
 
 E.g. `GET /ghost/api/v0.1/schedules/posts/`
 E.g. `GET /ghost/api/v0.1/schedules/posts/?from=datetime&to=datetime`
@@ -157,11 +171,11 @@ When The Cron pings a URI to tell it to run, it should also handle the response 
 
 The Default Cron needs to work for the majority of self-installs. The proposal is to use the [node-cron](https://github.com/ncb000gt/node-cron) module, which is a wrapper around setTimeout that provides for setting up "jobs" using both datetime and cron time formats. It abstracts away some gnarly logic and provides a clean interface for creating jobs, no matter which time format we're using.
 
-There are several strategies which could be used for scheduling (see the section on [scheduling strategies]() at the end of this document) as a first iteration we could perhaps use **strategy c: on time**, however for best reliability and performance I believe that **strategy e** is going to be the winner - that is running a regular job every [x time interval] which asks The Scheduler for any scheduled items which should happen in the next [x time interval] and setting up a job to handle each item. The [node-cron](https://github.com/ncb000gt/node-cron) module should make this sort of setup quite simple.
+There are several strategies which could be used for scheduling (see the section on [Scheduling Strategies](#scheduling-strategies) at the end of this document) as a first iteration we could perhaps use [strategy c: on time](#strategy-c-on-time), however for best reliability and performance I believe that [strategy e:hybrid](#strategy-e-hybrid) is going to be the winner - that is running a regular job every [x time interval] which asks The Scheduler for any scheduled items which should happen in the next [x time interval] and setting up a job to handle each item (x time interval would be something like 5 minutes). The [node-cron](https://github.com/ncb000gt/node-cron) module should make this sort of setup quite simple.
 
 In addition to accepting instructions from The Scheduler and creating jobs for those items, The Default Cron will also need to know when it is being initialised/constructed, so that the main job can be initialised.
 
-The Default Cron should understand that a 404 from the API means the task had already been run, it should also handle other error responses and use them to retry the job 3 times. 3 failures should result in the task being aborted. 
+The Default Cron should have some basic error handling. It should understand that a 404 from the API means the task had already been run, it should also handle other error responses and use them to retry the job something like 3 times, each after 5 minutes. 3 failures should result in the task being aborted. 
 
 #### Cache busting
 
@@ -173,11 +187,11 @@ For the time being, I think it’s more important to make it possible to add add
 
 ## Scheduling Strategies
 
-There are several different strategies we can use for implementing a cron that ensures actions happen at the correct time. 
+There are several different strategies we can use for implementing a cron that ensures actions happen at the correct time. In the following explanations, [5 minutes] can be replaced with any time interval.
 
 #### Strategy a: always late.
 
-The cron runs a task every [5] minutes. Each time it runs, that task looks at all the items which have been scheduled, finds any item that was scheduled to happen in the past, and pings the URI for those items to tell them to run.
+The cron runs a task every [5 minutes]. Each time it runs, that task looks at all the items which have been scheduled, finds any item that was scheduled to happen in the past, and pings the URI for those items to tell them to run.
 
 Pros:
 
@@ -186,13 +200,13 @@ Pros:
 
 Cons:
 
-- posts are almost always published late by up to [5] minutes
+- posts are almost always published late by up to [5 minutes]
 - need a way to refer to scheduled items, e.g. a call to the scheduler or some internal storage
 - if lots of posts are scheduled close together, they may all get published simultaneously.
 
 #### Strategy b: always early.
 
-The cron task runs every [5] minutes. Each time it runs, that task looks at all the items which have been scheduled, finds any item that was scheduled to happen in the past or up to [5] minutes in the future, and pings the URI for those items to tell them to run.
+The cron task runs every [5 minutes]. Each time it runs, that task looks at all the items which have been scheduled, finds any item that was scheduled to happen in the past or up to [5 minutes] in the future, and pings the URI for those items to tell them to run.
 
 Pros:
 
@@ -201,7 +215,7 @@ Pros:
 
 Cons:
 
-- posts are almost always published up to [5] minutes early
+- posts are almost always published up to [5 minutes] early
 - need a way to refer to scheduled items, e.g. a call to the scheduler or some internal storage
 - if lots of posts are scheduled close together, they may all get published simultaneously.
 
@@ -240,7 +254,7 @@ Cons:
 
 #### Strategy e: hybrid
 
-Using strategy b (always early) run a cron every [5] minutes which looks to see if any items are scheduled to occur in the next [5] minutes or if any have been missed. If there are matching scheduled items the cron sets up a job to happen at the correct time as in strategy c. If an item has been missed, its URI is pinged immediately.
+Using strategy b (always early) run a cron every [5 minutes] which looks to see if any items are scheduled to occur in the next [5 minutes] or if any have been missed. If there are matching scheduled items the cron sets up a job to happen at the correct time as in strategy c. If an item has been missed, its URI is pinged immediately.
 
 Pros:
 
