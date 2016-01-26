@@ -13,7 +13,7 @@ Ghost imports from existing blogs via a custom JSON data format, which is descri
 * Tumblr users can use [Tumblr to Ghost](https://github.com/jpadilla/tumblr-to-ghost)
 
 ## Importing the JSON
-Once you've generated the JSON go to `/ghost/debug` on your blog to access the import form.
+Once you've generated the JSON go to the Labs Menu (`/ghost/settings/labs/`) on your blog to access the import form.
 
 ## Rolling your own.
 
