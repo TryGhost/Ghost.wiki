@@ -33,6 +33,7 @@ Here's a quick list of the most useful pages:
 
 **Product vision:**
 
+* [Post Scheduling 101](wiki/Post-Scheduling-101)
 * [Channels 101](wiki/Channels-101)
 * [Tags 101](wiki/Tags-101)
 * [Imagining the Ghost Developer Kit](wiki/Imagining-the-Ghost-Developer-Kit)
