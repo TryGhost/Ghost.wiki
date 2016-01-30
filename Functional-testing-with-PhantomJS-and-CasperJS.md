@@ -9,6 +9,10 @@ This is super-duper simple using [Homebrew](http://brew.sh/)
 
 `brew update && brew install homebrew/versions/phantomjs198`
 
+If you are on OS X versions newer than Yosemite due to an upstream incompatibility you will need to run this instead:
+
+npm install phantom phantomjs -g
+
 #### Casperjs:
 
 *Note:* Use `--devel` to get v1.1 which we require
