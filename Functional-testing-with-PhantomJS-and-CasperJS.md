@@ -1,4 +1,6 @@
-This is a [nice intro](http://dannycroft.co.uk/front-end-unit-testing-with-javascript/) to functional testing with [phantomjs](http://phantomjs.org/) & [casperjs](http://casperjs.org/)
+This is a [nice intro](http://dannycroft.co.uk/front-end-unit-testing-with-javascript/) to functional testing with [phantomjs](http://phantomjs.org/) & <strike>[casperjs](http://casperjs.org/)</strike>.
+
+Note: Casper.js is no longer required.
 
 ## Installation
 
@@ -13,12 +15,6 @@ If you are on OS X versions newer than Yosemite due to an upstream incompatibili
 
 npm install phantom phantomjs -g
 
-#### Casperjs:
-
-*Note:* Use `--devel` to get v1.1 which we require
-
-`brew install casperjs --devel` 
-
 ###Linux / Vagrant box
 
 #### Phantomjs:
@@ -31,13 +27,6 @@ E.g. for 64-bit (find out which architecture you're on with `arch`)
 * $ `cd phantomjs-1.9.8-linux-x86_64`
 * $ `ln -sf "$(pwd)"/bin/phantomjs /usr/local/bin/phantomjs` (may require sudo)
 
-#### Casperjs:
-
-Git method is recommended. Doesn't matter where you clone casper.
-* $ `git clone git://github.com/n1k0/casperjs.git`
-* $ `cd casperjs`
-* $ `ln -sf "$(pwd)"/bin/casperjs /usr/local/bin/casperjs` (may require sudo)
-
 ### Windows
 
 As always, Windows is a little tricky
@@ -47,23 +36,6 @@ As always, Windows is a little tricky
 1. Download the zip from phantomjs: http://phantomjs.org/download.html
 2. Unzip it to a safe/sensible location. I would recommend C:\phantomjs
 3. Add `;C:\phantomjs` (or the correct path if you unzipped somewhere different) to the end of your PATH environment variable (the System one). If you're not familiar with finding your environment variables in Windows, [this should help](http://www.computerhope.com/issues/ch000549.htm).
-
-#### Casperjs:
-
-1\. Either:
-
-download the latest zip from this page: http://docs.casperjs.org/en/latest/installation.html and unzip to a safe & sensible location like `C:\casperjs` 
-
-or (**recommended**) the git method (easier to keep up to date with versions):
-
-Via a command line (to install at `C:\casperjs`):
-* `C:`
-* `cd \`
-* `git clone git://github.com/n1k0/casperjs.git`
-
-or use TortoiseGIT
-
-2\. Add `;C:\casperjs\bin` (or the correct path if you installed somewhere different) to the end of your PATH environment variable (the System one).
 
 ## Running the tests
 
