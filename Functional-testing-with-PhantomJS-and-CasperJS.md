@@ -1,13 +1,11 @@
-This is a [nice intro](http://dannycroft.co.uk/front-end-unit-testing-with-javascript/) to functional testing with [phantomjs](http://phantomjs.org/) & <strike>[casperjs](http://casperjs.org/)</strike>.
+This is a [nice intro](http://dannycroft.co.uk/front-end-unit-testing-with-javascript/) to functional testing with [phantomjs](http://phantomjs.org/) & <strike>[casperjs](http://casperjs.org/)</strike> (**Note:** Casper.js is no longer used or required in Ghost).
 
-Note: Casper.js is no longer required.
+
 
 ## Installation
 
 ### Mac
 This is super-duper simple using [Homebrew](http://brew.sh/)
-
-#### Phantomjs:
 
 `brew update && brew install homebrew/versions/phantomjs198`
 
@@ -16,8 +14,6 @@ If you are on OS X versions newer than Yosemite due to an upstream incompatibili
 npm install phantom phantomjs -g
 
 ###Linux / Vagrant box
-
-#### Phantomjs:
 
 Use `wget` to fetch the correct archive from http://phantomjs.org/download.html
 
@@ -30,8 +26,6 @@ E.g. for 64-bit (find out which architecture you're on with `arch`)
 ### Windows
 
 As always, Windows is a little tricky
-
-#### Phantomjs:
 
 1. Download the zip from phantomjs: http://phantomjs.org/download.html
 2. Unzip it to a safe/sensible location. I would recommend C:\phantomjs
