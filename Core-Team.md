@@ -11,6 +11,7 @@ The purpose of the Core Team is not to reinforce people's self-worth, it is to f
 * Matt: https://github.com/novaugust
 * Jason: https://github.com/jaswilli
 * David B: https://github.com/dbalders 
+* Austin: https://github.com/acburdine
 
 
 ### What makes a great Core Team member?
