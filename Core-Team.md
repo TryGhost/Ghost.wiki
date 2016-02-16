@@ -25,7 +25,7 @@ As ambassadors of the Ghost project it is very important that these are people w
 
 When a Core Team member accepts their invitation to join, they agree to uphold our [contribution](https://github.com/TryGhost/Ghost/blob/master/CONTRIBUTING.md), [community](https://ghost.org/about/guidelines/) and [product](https://github.com/TryGhost/Ghost/wiki/What-makes-it-into-Ghost-core%3F) guidelines, to dedicate some of their free time to taking part in triaging, code reviewing and providing feedback and also to mentor new contributors.
 
-Core Team members are model contributors, who lead by example. To be effective in this role, they are granted commit rights on the main repositories, moderator rights on the forum, and the ability to manage the [public roadmap](https://trello.com/b/EceUgtCL/ghost-roadmap). They will also be given a direct line of communication with Ghost Staff via slack guest accounts, so that help and advice is always on hand.
+Core Team members are model contributors, who lead by example. To be effective in this role, they are granted commit rights on the main repositories, moderator rights on the forum, and the ability to manage the [public roadmap](https://trello.com/b/EceUgtCL/ghost-roadmap). They will also be given a direct line of communication with Ghost Staff via a dedicated slack channel, so that help and advice is always on hand.
 
 ### How are the Core Team members chosen?
 
