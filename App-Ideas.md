@@ -44,7 +44,8 @@ Quick List from looking around GitHub / Forum:
 * Editor stuff
   * Hemmingway app
   * Markdown Flavors
-  * Mathjax / KaTeX
+  * MathJax / KaTeX / LaTeX
+    * Completed as a showdown-ghost extension: https://gist.github.com/justathoughtor2/7dbbecc912dfe4d3580b
   * Vim bindings
 * Media
   * oEmbed
