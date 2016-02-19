@@ -14,7 +14,7 @@ This is super-duper simple using [Homebrew](http://brew.sh/)
 Use `wget` to fetch the correct archive from http://phantomjs.org/download.html
 
 E.g. for 64-bit (find out which architecture you're on with `arch`)
-* $ `wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.8-linux-x86_64.tar.bz2`
+* $ `wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-2.1.1-linux-x86_64.tar.bz2`
 * $ `tar xvjf phantomjs-1.9.8-linux-x86_64.tar.bz2`
 * $ `cd phantomjs-1.9.8-linux-x86_64`
 * $ `ln -sf "$(pwd)"/bin/phantomjs /usr/local/bin/phantomjs` (may require sudo)
@@ -43,4 +43,3 @@ $ grunt test-functional --target=client/app_test.js
 ```
 
 The [Grunt file](https://github.com/TryGhost/Ghost/blob/master/Gruntfile.js#L750) has further documentation on this.
-
