@@ -12,7 +12,7 @@ Here's a quick list of the most useful pages:
 
 **For contributors:**
 
-* [Contributing Guide](https://github.com/TryGhost/Ghost/blob/master/CONTRIBUTING.md)
+* [Contributing Guide](https://github.com/TryGhost/Ghost/blob/master/.github/CONTRIBUTING.md)
 * [Code standards](wiki/Code-standards) 
 * [Git workflow](wiki/Git-workflow)
 * [Grunt Toolkit](wiki/Grunt-Toolkit)
