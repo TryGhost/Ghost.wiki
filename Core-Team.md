@@ -1,4 +1,4 @@
-The Core Team is a new concept for Ghost. The Core Team is a small (but growing) number of trusted committers who have additional responsibilities beyond that of a contributor. They are ambassadors of the Ghost project, who help us to regularly ship high quality code to our users.
+The Core Team is a small (but growing) number of trusted committers who have additional responsibilities beyond that of a contributor. They are ambassadors of the Ghost project, who help us to regularly ship high quality code to our users.
 
 The purpose of the Core Team is not to reinforce people's self-worth, it is to further the Ghost project by getting good code into the codebase with the minimum of fuss (adapted from [Producing Open Source Software](http://producingoss.com/en/committers.html#choosing-committers) by Karl Fogel).
 
