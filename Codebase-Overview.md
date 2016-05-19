@@ -2,7 +2,7 @@ This is an overview of how the Ghost codebase is structured and how the differen
 
 Conceptually, Ghost is made up of three different applications: 
 - the JSON data API
-- the client-side admin panel app which is built in Ember
+- the [client-side admin panel](https://github.com/TryGhost/Ghost-Admin) app which is built in Ember
 - the server-side application which renders the blog with the active theme.
 
 The diagram below shows how the three applications communicate with each other. It shows how both the API and the blog rendering lives server-side and so communicate via a simple `require()`, and the admin panel is a fully client-side application which communicates with the API over HTTP.
@@ -43,7 +43,7 @@ Physically, Ghost is structured in two main folders:
 
 The core directory is further split into four directories
 
-* **client** - the client-side admin panel app, all code in here is written in ember
+* **client** - the client-side admin panel app, all code in here is written in ember. This code lives in the [Ghost-Admin](https://github.com/TryGhost/Ghost-Admin) repo and is pulled in via git submodule
 * **server** - server side code, which contains the API and models, plus all the helpers and code needed to render the blog frontend.
 * **shared** - anything shared between the server and client
 * **test** - various test suites
