@@ -19,7 +19,7 @@ Inside the folder, create a `package.json` and an `index.js` file.
 ```
 {
   "name":"my-app",
-  "version": "0.x",
+  "version": "0.0.x",
   "dependencies": {
     "ghost-app": "0.0.2"
   }
