@@ -1,6 +1,5 @@
-# How to install Nodejs LTS on any Linux distro
 For new Ghost user running an Ghost Blog have some difficult.
- If you don't want to hit those difficult, just use [Ghost Pro](https://ghost.org) 
+If you don't want to hit those difficult, just use [Ghost Pro](https://ghost.org) 
 and  contribute to Ghost Foundation. It a good choose. 
 Read [pros and cons](https://ghost.org/ghost-pro-vs-self-hosting/) before you want use Ghost self-hosted. 
 
