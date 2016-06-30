@@ -8,6 +8,6 @@ Read [pros and cons](https://ghost.org/ghost-pro-vs-self-hosting/) before you wa
 To done this step you can read [How to install Nodejs on any Linux distro](http://blog.sudoask.com/how-to-install-nodejs-on-any-linux-distro/)
 2. Install Ghost blog platform 
 3. [Use Nginx for speedup Ghost application](http://blog.sudoask.com/the-simplest-way-to-run-node-js-as-service-with-systemd/blog.sudoask.com/speed-up-nodejs-application-with-nginx-proxy-caching/)
-4. [Make Ghost running forever, you can use Systemd](http://blog.sudoask.com/the-simplest-way-to-run-node-js-as-service-use-systemd/). I recommended. 
+4. [Make Ghost running forever,use Systemd](http://blog.sudoask.com/the-simplest-way-to-run-node-js-as-service-use-systemd/). I recommended. 
 
 I have write full step guide to use [Ghost self-hosted](http://blog.sudoask.com/the-complete-guide-to-self-hosted-ghost-blog-on-ubuntu-debian/) , you can follow above step or read this article [The complete guide to self-hosted Ghost blog ](http://blog.sudoask.com/the-complete-guide-to-self-hosted-ghost-blog-on-ubuntu-debian/) 
