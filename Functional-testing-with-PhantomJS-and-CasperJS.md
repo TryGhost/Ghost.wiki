@@ -31,15 +31,29 @@ As always, Windows is a little tricky
 
 If you want automated testing, we've got a grunt task that has you covered. The following command will have you up and running:
 
+####Test all
 ```
-$ grunt test-functional
+$ grunt test-all
+```
+####Test functional
+```
+$ grunt test-server
+```
+####Test client
+```
+$ grunt test-client
 ```
 
 If you want to target a particular file or folder you can use:
 
 ```
-$ grunt test-functional --target=client
-$ grunt test-functional --target=client/app_test.js
+$ grunt test:unit
+$ grunt test:unit/filters_spec.js
+```
+
+Or for the client:
+```
+cd core/client && ember test -f "Acceptance: Settings - Navigation"
 ```
 
 The [Grunt file](https://github.com/TryGhost/Ghost/blob/master/Gruntfile.js#L750) has further documentation on this.
