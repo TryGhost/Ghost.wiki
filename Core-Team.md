@@ -8,11 +8,12 @@ The purpose of the Core Team is not to reinforce people's self-worth, it is to f
 * John: https://github.com/johnonolan (Ghost Foundation)
 * Sebastian: https://github.com/sebgie (Ghost Foundation)
 * Kevin: https://github.com/kevinansfield (Ghost Foundation)
-* Kate: https://github.com/kirrg001 (Ghost Foundation)
 * Matt: https://github.com/novaugust
 * Jason: https://github.com/jaswilli
 * David B: https://github.com/dbalders 
 * Austin: https://github.com/acburdine
+* Kate: https://github.com/kirrg001 (Ghost Foundation)
+* Felix: https://github.com/felixrieseberg 
 
 
 ### What makes a great Core Team member?
