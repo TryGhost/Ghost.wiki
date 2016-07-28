@@ -1,3 +1,5 @@
+This article is no longer relevant.
+
 Markdown is the heart of Ghost, and as such we intend to make working with it one of our core competencies.
 
 The version of Markdown used in Ghost (sometimes dubbed 'Haunted Markdown') is based on John Gruber's original [Markdown project](http://daringfireball.net/projects/markdown/), and borrows from [Github Flavored Markdown](https://help.github.com/articles/github-flavored-markdown) and [MultiMarkdown](http://fletcherpenney.net/multimarkdown/). It has a focus on producing consistent results whilst editing, so that the experience of live previewing is smooth.
