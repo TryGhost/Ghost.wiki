@@ -36,4 +36,8 @@ and run it
 
 `$ npm start --production`
 
+You can also run it in background using `forever`, which will run as a background service
+
+`$ NODE_ENV=production forever start index.js`
+
 To test the ghost blog from my host machine, I had to change the ip address from 127.0.0.1 to 0.0.0.0 to make Ghost listen on all interfaces, after that I could access the server on http://freebsd:2368/ with Firefox running on the host system.
