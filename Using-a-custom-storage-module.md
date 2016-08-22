@@ -1,7 +1,7 @@
 ## Breaking Changes
 
 ### 0.10.0
-In 0.10.0 we have added a small storage validation. This validation ensures that a minimum of required functions are implemented (`save`, `exists`, `serve`). If you install 0.10.0 and your custom storage adapter has no implementation of e.g. `exists`, node won't start. 
+In 0.10.0 we have added a small storage validation. This validation ensures that a minimum of required functions are implemented (`save`, `exists`, `serve`, 'delete'). If you install 0.10.0 and your custom storage adapter has no implementation of e.g. `exists`, node won't start. 
 
 
 ## General
