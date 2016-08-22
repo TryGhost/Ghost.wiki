@@ -1,3 +1,10 @@
+## Breaking Changes
+
+### 0.10.0
+In 0.10.0 we have added a small storage validation. This validation ensures that a minimum of required functions are implemented (`save`, `exists`). If you install 0.10.0 and your custom storage adapter has no implementation of e.g. `exists`, node won't start. 
+
+
+## General
 As of [Ghost 0.6.0](), it is possible to easily replace the storage layer which handles images with custom code. This means you can send your images to a 3rd party image service, CDN, or database without changing Ghost core.
 
 The storage layer is used to store images both from an upload via the admin UI or API, and also when images are included in a zip file uploaded to the importer. The methods needed and how they are used by Ghost is described in the [Storage API section](#storage-api) below. 
