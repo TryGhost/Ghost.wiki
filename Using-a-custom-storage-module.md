@@ -3,6 +3,8 @@
 ### 0.10.0
 In 0.10.0 we have added a small storage validation. This validation ensures that a minimum of required functions are implemented (`save`, `exists`, `serve`, `delete`). If you install 0.10.0 and your custom storage adapter has no implementation of e.g. `exists`, node won't start. 
 
+Besides to that, your custom storage adapter needs to call the constructor of the Base class, see https://github.com/TryGhost/Ghost/blob/master/core/server/storage/local-file-store.js#L16.
+
 
 ## General
 As of [Ghost 0.6.0](), it is possible to easily replace the storage layer which handles images with custom code. This means you can send your images to a 3rd party image service, CDN, or database without changing Ghost core.
