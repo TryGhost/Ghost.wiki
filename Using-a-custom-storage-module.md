@@ -114,6 +114,7 @@ More documentation on this coming soon, in the meantime, check out these example
 - [ghost-google-drive](https://github.com/robincsamuel/ghost-google-drive) saves to [Google drive](https://drive.google.com)
 - [ghost-azure-storage](https://github.com/tparnell8/ghost-azurestorage) saves to [azure storage](https://azure.microsoft.com/en-us/services/storage/)
 - [ghost-imgur](https://github.com/wrenth04/ghost-imgur) saves to [Imgur](http://imgur.com/)
+- [google-cloud-storage](https://github.com/thombuchi/ghost-google-cloud-storage)
 
 ## Planned Changes
 
