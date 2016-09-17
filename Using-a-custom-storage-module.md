@@ -108,6 +108,7 @@ More documentation on this coming soon, in the meantime, check out these example
 - [local-file-store](https://github.com/TryGhost/Ghost/blob/0304816/core/server/storage/local-file-store.js) (Ghost's default) saves images to the local filesystem
 - [http-store](https://gist.github.com/ErisDS/559e11bf3e84b89a9594) passes image requests through to an HTTP endpoint
 - [s3-store](https://github.com/spanishdict/ghost-s3-compat) saves to Amazon S3 and proxies requests to S3
+– [s3-store](https://github.com/colinmeinke/ghost-storage-adapter-s3) saves to Amazon S3 and works with 0.10+
 - [qn-store](https://github.com/Minwe/qn-store) saves to [Qiniu storage](http://www.qiniu.com/)
 - [ghost-cloudinary-store](https://github.com/sethbrasile/ghost-cloudinary-store) saves to [Cloudinary](http://cloudinary.com/)
 - [upyun-ghost-store](https://github.com/sanddudu/upyun-ghost-store) saves to [Upyun](https://www.upyun.com)
