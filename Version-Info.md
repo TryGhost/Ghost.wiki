@@ -1,7 +1,7 @@
 | Version No | Database Version | Date | Public? | 
 | ----------:| ----------------:|------|---------|
-| [0.11.1](https://github.com/TryGhost/Ghost/releases/tag/0.11.1) | 008 | 2016-08-15 | Y | 
-| [0.11.0](https://github.com/TryGhost/Ghost/releases/tag/0.11.0) | 008 | 2016-08-15 | Y | 
+| [0.11.1](https://github.com/TryGhost/Ghost/releases/tag/0.11.1) | 008 | 2016-09-30 | Y | 
+| [0.11.0](https://github.com/TryGhost/Ghost/releases/tag/0.11.0) | 008 | 2016-09-15 | Y | 
 | [0.10.0](https://github.com/TryGhost/Ghost/releases/tag/0.10.0) | 007 | 2016-08-29 | Y | 
 | [0.9.0](https://github.com/TryGhost/Ghost/releases/tag/0.9.0) | 006 | 2016-07-26 | Y | 
 | [0.8.0](https://github.com/TryGhost/Ghost/releases/tag/0.8.0) | 005 | 2016-05-18 | Y | 
