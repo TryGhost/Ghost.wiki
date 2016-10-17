@@ -21,11 +21,13 @@ For example if you want to use the [Heroku Scheduler](https://elements.heroku.co
 
 `my-adapter.js`
 
-**Attention: You need to adapt the path to your SchedulingBase.**
 
 ```
-// change the require path so that your adapter can import the scheduling base
-var SchedulingBase = require('..../core/server/scheduling/SchedulingBase');
+var util = require('util');
+
+// If this require does not work, then your content folder structure is different
+// So change the require path so that your adapter can import the scheduling base.
+var SchedulingBase = require('../../core/server/scheduling/SchedulingBase');
 
 function MyAdapter(options) {
     SchedulingBase.call(this, options);
@@ -58,6 +60,8 @@ MyAdapter.prototype.unschedule = function(object) {
 
 //this function is called on server bootstrap
 MyAdapter.prototype.run = function() {};
+
+module.exports = MyAdapter;
 ```
 
 **2. Adding your adapter**  
