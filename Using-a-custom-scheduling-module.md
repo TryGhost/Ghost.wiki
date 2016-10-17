@@ -21,6 +21,8 @@ For example if you want to use the [Heroku Scheduler](https://elements.heroku.co
 
 `my-adapter.js`
 
+**Attention: You need to adapt the path to your SchedulingBase.**
+
 ```
 // change the require path so that your adapter can import the scheduling base
 var SchedulingBase = require('..../core/server/scheduling/SchedulingBase');
