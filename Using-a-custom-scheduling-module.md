@@ -59,7 +59,7 @@ MyAdapter.prototype.run = function() {};
 ```
 
 **2. Adding your adapter**  
-- copy your adapter to `content/data/scheduling/`.
+- copy your adapter to `content/scheduling/`.
 
 **3. Extend your `config.js`**
 
