@@ -23,7 +23,7 @@ For example if you want to use the [Heroku Scheduler](https://elements.heroku.co
 
 ```
 // change the require path so that your adapter can import the scheduling base
-var SchedulingBase = require('..../core/server/scheduling/SchedulingBase'),
+var SchedulingBase = require('..../core/server/scheduling/SchedulingBase');
 
 function MyAdapter(options) {
     SchedulingBase.call(this, options);
