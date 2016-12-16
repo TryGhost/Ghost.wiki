@@ -1,3 +1,12 @@
+## Breaking Changes
+
+### 0.10.0
+In 0.10.0 we have added a small storage validation. This validation ensures that a minimum of required functions are implemented (`save`, `exists`, `serve`, `delete`). If you install 0.10.0 and your custom storage adapter has no implementation of e.g. `exists`, node won't start. 
+
+Besides to that, your custom storage adapter needs to call the constructor of the Base class, see https://github.com/TryGhost/Ghost/blob/master/core/server/storage/local-file-store.js#L16.
+
+
+## General
 As of [Ghost 0.6.0](), it is possible to easily replace the storage layer which handles images with custom code. This means you can send your images to a 3rd party image service, CDN, or database without changing Ghost core.
 
 The storage layer is used to store images both from an upload via the admin UI or API, and also when images are included in a zip file uploaded to the importer. The methods needed and how they are used by Ghost is described in the [Storage API section](#storage-api) below. 
@@ -98,12 +107,16 @@ More documentation on this coming soon, in the meantime, check out these example
 
 - [local-file-store](https://github.com/TryGhost/Ghost/blob/0304816/core/server/storage/local-file-store.js) (Ghost's default) saves images to the local filesystem
 - [http-store](https://gist.github.com/ErisDS/559e11bf3e84b89a9594) passes image requests through to an HTTP endpoint
-- [s3-store](https://github.com/muzix/ghost-s3/blob/master/index.js) saves to amazon S3
+- [s3-store](https://github.com/spanishdict/ghost-s3-compat) saves to Amazon S3 and proxies requests to S3
+- [s3-store](https://github.com/colinmeinke/ghost-storage-adapter-s3) saves to Amazon S3 and works with 0.10+
 - [qn-store](https://github.com/Minwe/qn-store) saves to [Qiniu storage](http://www.qiniu.com/)
 - [ghost-cloudinary-store](https://github.com/sethbrasile/ghost-cloudinary-store) saves to [Cloudinary](http://cloudinary.com/)
 - [upyun-ghost-store](https://github.com/sanddudu/upyun-ghost-store) saves to [Upyun](https://www.upyun.com)
 - [ghost-google-drive](https://github.com/robincsamuel/ghost-google-drive) saves to [Google drive](https://drive.google.com)
 - [ghost-azure-storage](https://github.com/tparnell8/ghost-azurestorage) saves to [azure storage](https://azure.microsoft.com/en-us/services/storage/)
+- [ghost-imgur](https://github.com/wrenth04/ghost-imgur) saves to [Imgur](http://imgur.com/)
+- [google-cloud-storage](https://github.com/thombuchi/ghost-google-cloud-storage)
+- [ghost-oss-store](https://github.com/MT-Libraries/ghost-oss-store) saves to [Aliyun OSS](https://www.aliyun.com/product/oss)
 
 ## Planned Changes
 
