@@ -39,7 +39,8 @@ If you have an idea, please add it to the list no need to break it down into fea
 * Tag Cloud
 * Include "featured post" on front page - one way to do this would be have a "featured" tag and an api for `/tag/:tag`
 * Add mp4 video same was as images, but with Automatic generation of HLS-files and thumbnail.
-* support add webhook when added or updated post, and the web hook URL can define by admin
+* support add webhook when added or updated post, and the web hook URL can define by admin.
+
 Quick List from looking around GitHub / Forum:
 
 * Editor stuff
