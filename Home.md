@@ -3,19 +3,7 @@
 The wiki contains all kinds of documentation about the development of Ghost, and is also the place where you'll find early documentation for working with the various APIs. These documents are usually aimed at the people developing features, so they're rough around the edges, but they're here nonetheless.
 
 Here's a quick list of the most useful pages:
-```html
- <!DOCTYPE html>
-<html>
-<head>
-<title>Title of the document</title>
-</head>
 
-<body>
-The content of the document......
-</body>
-
-</html> 
-```
 **General:**
 
 * [Roadmap](wiki/Roadmap) (mostly a link to the [Public Roadmap](https://trello.com/b/EceUgtCL/ghost-roadmap))
