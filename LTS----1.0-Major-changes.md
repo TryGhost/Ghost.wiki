@@ -32,4 +32,4 @@
 
 ## Themes
 
-Documented here: http://themes.ghost.org/docs/changelog#ghost-10-planned
+* theme API changes are documented here: http://themes.ghost.org/docs/changelog#ghost-10-planned
