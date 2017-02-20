@@ -29,3 +29,7 @@
 ## Ghost as npm module
 
 * not sure if this works anymore? There are probably new considerations here / documentation will need changing.
+
+## Themes
+
+Documented here: http://themes.ghost.org/docs/changelog#ghost-10-planned
