@@ -28,7 +28,7 @@ Command must be executed in your Ghost directory.
 ```
 ghost ls                      [lists all running blogs]
 ghost start --development
-ghost stop --development
+ghost stop  --development
 ```
 
 ## Reconfigure your blog
