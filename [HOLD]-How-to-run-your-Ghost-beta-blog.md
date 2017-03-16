@@ -41,6 +41,8 @@ ghost config --development
 ```
 
 ## Feedback
+We are happy about any Feedback.
+
 Please swing by our [slack channel](https://slack.ghost.org) or send a mail to dev@ghost.org.
 
 ## References
