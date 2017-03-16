@@ -24,7 +24,7 @@ knex-migrator init
 
 <pre>
 <b>grunt dev</b>
-    will start Ghost and auto reload/build any changed files server- and clientside
+    will start Ghost and auto reload/rebuild server- and clientside on changes
 <b>grunt build</b>
     will rebuild the client
 <b>node index.js</b>
