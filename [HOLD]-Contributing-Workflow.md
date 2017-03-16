@@ -67,10 +67,18 @@ Is the new login using an OAuth2 service. We have setup a dev OAuth2 service, wh
 
 ## Start and build Ghost
 
-```
-grunt dev     [will start Ghost and auto reload/build any changed files server- and clientside]
-grunt build   [will rebuild the client]
-```
+<pre>
+<b>grunt dev</b>
+    will start Ghost and auto reload/build any changed files server- and clientside
+<b>grunt build</b>
+    will rebuild the client
+<b>node index.js</b>
+    alternative way to start the Ghost server (won't build the client)
+<b>MODE=long node.index.js</b>
+    logging is expanded, very useful if you debug
+<b>DEBUG=ghost:* node index.js</b>
+    show all Ghost debug logs, very useful if you debug
+</pre>
 
 ## Blog setup
 The blog setup requires you to start Ghost and navigate to e.g. `localhost:2368/ghost`.
@@ -79,23 +87,31 @@ It contains two steps to successfully have access to the Ghost admin panel.
 ## Database
 We are using [knex-migrator](https://github.com/TryGhost/knex-migrator) to initialise, reset or migrate the database. As developer you often need to reset your database and recreate.
 
-These are the common commands:
-```
-knex-migrator init                         [will create and initialise the target database]
-NODE_ENV=production knex-migrator init     [will create and initialise the target database for production]
-knex-migrator reset                        [will reset your database]
-knex-migrator health                       [will tell you if your database is healthy]
-```
+<pre>
+<b>knex-migrator init</b>
+    will create and initialise the target database
+<b>NODE_ENV=production knex-migrator init</b>
+    will create and initialise the target database for production
+<b>knex-migrator reset</b>
+    will reset your database
+<b>knex-migrator health</b>
+    will tell you if your database is healthy
+</pre>
 
 ## Testing
 
 ### server
-```
-grunt test:core/test/unit/scheduling/SchedulingDefault_spec.js     [run a single test]
-grunt lint                                                         [run jscs/jshint]
-grunt test-all                                                     [run all tests]
-NODE_ENV=testing-mysql grunt test-all                              [run all tests]
-```
+
+<pre>
+<b>grunt test:core/test/unit/scheduling/SchedulingDefault_spec.js</b>
+    run a single test
+<b>grunt test-all</b>
+    run all tests
+<b>NODE_ENV=testing-mysql grunt test-all</b>
+    run all tests with MySQL
+<b>grunt lint</b>
+    run jscs/jshint
+</pre>
 
 ### client
 This requires you to navigate to `core/client`.
