@@ -18,6 +18,41 @@ grunt init
 knex-migrator init
 ```
 
+
+
+## Start and build Ghost
+
+<pre>
+<b>grunt dev</b>
+    will start Ghost and auto reload/build any changed files server- and clientside
+<b>grunt build</b>
+    will rebuild the client
+<b>node index.js</b>
+    alternative way to start the Ghost server (won't build the client)
+<b>MODE=long node.index.js</b>
+    logging is expanded, very useful if you debug
+<b>DEBUG=ghost:* node index.js</b>
+    show all Ghost debug logs, very useful if you debug
+</pre>
+
+## Blog setup
+The blog setup requires you to start Ghost and navigate to e.g. `localhost:2368/ghost`.
+It contains two steps to successfully have access to the Ghost admin panel.
+
+## Database
+We are using [knex-migrator](https://github.com/TryGhost/knex-migrator) to initialise, reset or migrate the database. As developer you often need to reset your database and recreate.
+
+<pre>
+<b>knex-migrator init</b>
+    will create and initialise the target database
+<b>NODE_ENV=production knex-migrator init</b>
+    will create and initialise the target database for production
+<b>knex-migrator reset</b>
+    will reset your database
+<b>knex-migrator health</b>
+    will tell you if your database is healthy
+</pre>
+
 ## Configuration
 By default, you don't have to change any configuration. But it's good to know what you can change.
 If you want to change anything, please create a `config.development.json` file in your Ghost root. 
@@ -64,39 +99,6 @@ Is the new login using an OAuth2 service. We have setup a dev OAuth2 service, wh
     "type": "ghost"
 }
 ```
-
-## Start and build Ghost
-
-<pre>
-<b>grunt dev</b>
-    will start Ghost and auto reload/build any changed files server- and clientside
-<b>grunt build</b>
-    will rebuild the client
-<b>node index.js</b>
-    alternative way to start the Ghost server (won't build the client)
-<b>MODE=long node.index.js</b>
-    logging is expanded, very useful if you debug
-<b>DEBUG=ghost:* node index.js</b>
-    show all Ghost debug logs, very useful if you debug
-</pre>
-
-## Blog setup
-The blog setup requires you to start Ghost and navigate to e.g. `localhost:2368/ghost`.
-It contains two steps to successfully have access to the Ghost admin panel.
-
-## Database
-We are using [knex-migrator](https://github.com/TryGhost/knex-migrator) to initialise, reset or migrate the database. As developer you often need to reset your database and recreate.
-
-<pre>
-<b>knex-migrator init</b>
-    will create and initialise the target database
-<b>NODE_ENV=production knex-migrator init</b>
-    will create and initialise the target database for production
-<b>knex-migrator reset</b>
-    will reset your database
-<b>knex-migrator health</b>
-    will tell you if your database is healthy
-</pre>
 
 ## Testing
 
