@@ -31,6 +31,15 @@ ghost start --development
 ghost stop  --development
 ```
 
+## Logs
+Command must be executed in your Ghost directory.
+
+```
+grunt ls                      [copy the $NAME of your blog]
+grunt log $NAME
+grunt log $NAME -f            [tails your logs]          
+```
+
 ## Reconfigure your blog
 Helpful, if you want to change your blog url or your database credentials.
 
