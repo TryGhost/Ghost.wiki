@@ -38,6 +38,7 @@ knex-migrator init
 ## Blog setup
 The blog setup requires you to start Ghost and navigate to e.g. `localhost:2368/ghost`.
 You have to go through three steps to get access to the Ghost admin panel.
+The blog is running in `UTC` timezone by default. You can change the timezone by clicking `Settings-General-Site Timezone`.
 
 ## Database
 We are using [knex-migrator](https://github.com/TryGhost/knex-migrator) to initialise, reset or migrate the database. As developer you often need to reset your database and recreate.
@@ -77,26 +78,11 @@ Changing it to `MySQL` requires you to add:
 The default `encoding` is `utf8mb4`.
 
 ### Auth strategy
-By default Ghost uses remote authentication. There are two strategies:
-
-1. local password strategy
-2. remote strategy             [default]
-
-#### local password strategy
-Is the old known login via password and email via Ghost.
+By default Ghost uses remote authentication. Alternatively you can tell Ghost to use the local password authentication, which won't talk to the OAuth service.
 
 ```
 "auth": {
     "type": "password"
-}
-```
-
-#### remote strategy
-Is the new login using an OAuth2 service. We have setup a dev OAuth2 service, which can be used for developing. 
-
-```
-"auth": {
-    "type": "ghost"
 }
 ```
 
