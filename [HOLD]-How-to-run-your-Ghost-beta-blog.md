@@ -37,7 +37,7 @@ Helpful, if you want to change your blog url or your database credentials.
 Command must be executed in your Ghost directory.
 
 ```
-ghost config
+ghost config --development
 ```
 
 ## References
