@@ -40,6 +40,9 @@ Command must be executed in your Ghost directory.
 ghost config --development
 ```
 
+## Feedback
+Please swing by our [slack channel](https://slack.ghost.org) or send a mail to dev@ghost.org.
+
 ## References
 https://nodejs.org/en/download/package-manager/
 
