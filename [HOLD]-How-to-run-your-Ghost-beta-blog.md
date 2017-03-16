@@ -1,0 +1,46 @@
+# How to run your Ghost beta blog
+
+We will soon release the first beta version of Ghost 1.0.
+
+**The beta version is still for development only.** 
+
+But we would like to have as many people as possible testing the flow for and with us 🙃.
+
+## Requirements
+
+```
+npm install -g ghost-cli
+```
+
+## Install and start your blog
+You have to run `ghost` within the directory you would like to install Ghost.
+And it need's to be empty.
+
+```
+mkdir /path/to/your/blog      [e.g. /usr/local/ghost, /opt/ghost]
+cd /path/to/your/blog
+ghost install --development
+```
+
+## Start/Stop your blog
+Command must be executed in your Ghost directory.
+
+```
+ghost ls                      [lists all running blogs]
+ghost start
+ghost stop
+```
+
+## Reconfigure your blog
+Helpful, if you want to change your blog url or your database credentials.
+
+Command must be executed in your Ghost directory.
+
+```
+ghost config
+```
+
+## References
+https://nodejs.org/en/download/package-manager/
+
+https://github.com/TryGhost/Ghost-CLI
