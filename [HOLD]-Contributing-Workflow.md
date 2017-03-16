@@ -37,7 +37,7 @@ knex-migrator init
 
 ## Blog setup
 The blog setup requires you to start Ghost and navigate to e.g. `localhost:2368/ghost`.
-It contains two steps to successfully have access to the Ghost admin panel.
+You have to go through three steps to get access to the Ghost admin panel.
 
 ## Database
 We are using [knex-migrator](https://github.com/TryGhost/knex-migrator) to initialise, reset or migrate the database. As developer you often need to reset your database and recreate.
