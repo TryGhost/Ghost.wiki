@@ -8,9 +8,11 @@ But we would like to have as many people as possible testing the flow for and wi
 
 ## Requirements
 
-[Node.js/npm](https://nodejs.org/en/download/package-manager/) must be installed.
+[Node.js/npm](https://nodejs.org/en/download/package-manager/) must be installed. Ghost 1.0 supports node >= 4.2.x and >= 6.5.x.
 
-Ghost 1.0.0 supports node >= 4.2.x and >= 6.5.x.
+Furthermore, the `gcc` compiler is required. MacOSX users need [Xcode](https://developer.apple.com/xcode/) to be installed, Linux needs the [build essentials](https://wiki.ubuntuusers.de/GCC/).
+
+## Ready for the Ghost-CLI?
 
 ```
 npm install -g ghost-cli
@@ -59,6 +61,5 @@ We are happy about any Feedback.
 Please swing by our [slack channel](https://slack.ghost.org) or send a mail to dev@ghost.org.
 
 ## References
-https://nodejs.org/en/download/package-manager/
 
 https://github.com/TryGhost/Ghost-CLI
