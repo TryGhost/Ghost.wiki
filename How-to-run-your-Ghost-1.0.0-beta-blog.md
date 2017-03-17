@@ -25,7 +25,7 @@ You have to run `ghost` within the directory you would like to install Ghost.
 And it need's to be empty.
 
 ```
-mkdir /path/to/your/blog      [e.g. /usr/local/ghost, /opt/ghost]
+mkdir /path/to/your/blog      [e.g. /home/your-user/ghost /usr/local/ghost, /opt/ghost]
 cd /path/to/your/blog
 ghost install --development
 ```
