@@ -35,8 +35,8 @@ Command must be executed in your Ghost directory.
 
 ```
 ghost ls                      [lists all running blogs]
-ghost start --development
-ghost stop  --development
+ghost start
+ghost stop
 ```
 
 ## Logs
