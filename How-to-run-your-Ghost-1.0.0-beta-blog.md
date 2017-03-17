@@ -48,15 +48,6 @@ ghost log $NAME
 ghost log $NAME -f            [tails your logs]          
 ```
 
-## Reconfigure your blog
-Helpful, if you want to change your blog url or your database credentials.
-
-Command must be executed in your Ghost directory.
-
-```
-ghost config --development
-```
-
 ## Feedback
 We are happy about any Feedback.
 
