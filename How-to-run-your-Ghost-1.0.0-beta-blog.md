@@ -8,7 +8,7 @@ But we would like to have as many people as possible testing the flow for and wi
 
 ## Requirements
 
-First of all, you need `Node.js` and `npm`. The easiest way to install both is via the [node version manager](https://github.com/creationix/nvm), otherwise look at the official [Node.js instructions](https://nodejs.org/en/download/package-manager/).
+First of all, you need `node` and `npm`. The easiest way to install both is via the [node version manager](https://github.com/creationix/nvm), otherwise look at the official [node instructions](https://nodejs.org/en/download/package-manager/).
 
 **Ghost 1.0 supports node >= 4.2.x and >= 6.5.x.**
 
