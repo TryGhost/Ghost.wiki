@@ -1,4 +1,4 @@
-# Contributing Workflow
+# How to install & develop with Ghost 1.0
 
 ## Installation
 
