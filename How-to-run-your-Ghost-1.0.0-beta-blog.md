@@ -24,29 +24,36 @@ npm install -g ghost-cli
 You have to run `ghost` within the directory you would like to install Ghost.
 And it need's to be empty.
 
-```
-mkdir /path/to/your/blog      [e.g. /home/your-user/ghost or /opt/ghost]
-cd /path/to/your/blog
-ghost install local
-```
+<pre>
+<b>mkdir /path/to/your/blog</b>
+    e.g. ~/ghost or /home/your-user/ghost or /opt/ghost
+<b>cd /path/to/your/blog</b>
+    navigate to your Ghost folder
+<b>ghost install local</b>
+    will install and start your blog
+</pre>
 
 ## Start/Stop your blog
 Command must be executed in your Ghost directory.
 
-```
-ghost ls                      [lists all running blogs]
-ghost start
-ghost stop
-```
+<pre>
+<b>ghost ls</b>
+    lists all running blogs
+<b>ghost start</b>
+    start your blog
+<b>ghost stop</b>
+    stop your blog
+</pre>
 
 ## Logs
 Command must be executed in your Ghost directory.
 
-```
-ghost ls                      [copy the $NAME of your blog]
-ghost log $NAME
-ghost log $NAME -f            [tails your logs]          
-```
+<pre>
+<b>ghost ls</b>
+    Copy the Name of your blog
+<b>ghost log $Name -f</b>
+    Tails the log of your blog
+</pre>
 
 ## Feedback
 We are happy about any Feedback.
