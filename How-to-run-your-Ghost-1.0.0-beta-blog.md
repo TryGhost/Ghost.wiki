@@ -43,9 +43,9 @@ ghost stop
 Command must be executed in your Ghost directory.
 
 ```
-grunt ls                      [copy the $NAME of your blog]
-grunt log $NAME
-grunt log $NAME -f            [tails your logs]          
+ghost ls                      [copy the $NAME of your blog]
+ghost log $NAME
+ghost log $NAME -f            [tails your logs]          
 ```
 
 ## Reconfigure your blog
