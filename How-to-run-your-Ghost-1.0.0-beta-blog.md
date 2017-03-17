@@ -27,7 +27,7 @@ And it need's to be empty.
 ```
 mkdir /path/to/your/blog      [e.g. /home/your-user/ghost or /opt/ghost]
 cd /path/to/your/blog
-ghost install --development
+ghost install local
 ```
 
 ## Start/Stop your blog
