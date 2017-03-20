@@ -6,9 +6,10 @@ Here's a quick list of the most useful pages:
 
 **General:**
 
-* [Roadmap](wiki/Roadmap) (mostly a link to the [Public Roadmap](https://trello.com/b/EceUgtCL/ghost-roadmap))
-* [Planned Features](wiki/Planned-Features) 
+* [Feature requests](https://ideas.ghost.org)
+* [Slack community](https://slack.ghost.org)
 * [Core Team](wiki/Core-Team)
+
 
 **For contributors:**
 
