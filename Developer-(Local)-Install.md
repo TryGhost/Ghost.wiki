@@ -14,11 +14,14 @@ First of all, you need `node` and `npm`. The easiest way to install both is via 
 
 Furthermore, your system needs a `c++` compiler. MacOSX users need [Xcode](https://developer.apple.com/xcode/) to be installed, Linux needs the [build essentials](https://wiki.ubuntuusers.de/GCC/).
 
-## Ready for the Ghost-CLI?
+## Install Ghost-CLI
 
 ```
 npm install -g ghost-cli
 ```
+
+_Note:_ `npm i -g ghost-cli@latest` _will ensure the latest version, handy for an upgrade or if you're not sure if you already have it installed._
+
 
 ## Install and start your blog
 You have to run `ghost` within the directory you would like to install Ghost.
