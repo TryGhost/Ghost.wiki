@@ -1,6 +1,6 @@
 # How to run your Ghost beta blog
 
-We will soon release the first beta version of Ghost 1.0.
+Ghost master is currently an alpha build - that means it is under heavy, active development, things change a lot and are quite broken. We will soon release the first beta version of Ghost 1.0 for beta testing.
 
 **The beta version is still for development only.** 
 
