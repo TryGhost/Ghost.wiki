@@ -4,11 +4,11 @@
 
 <pre>
 <b>git clone git@github.com:TryGhost/Ghost.git ghost</b>
-    Download the Ghost code base
+    download the Ghost code base
 <b>cd ghost</b>
-    Navigate to the downloaded code base
+    navigate to the downloaded code base
 <b>npm run init</b>
-    Short command for: npm install -g knex-migrator ember-cli grunt-cli && npm install && grunt init
+    npm install -g knex-migrator ember-cli grunt-cli && npm install && grunt init
 </pre>
 
 ## Start and build Ghost
