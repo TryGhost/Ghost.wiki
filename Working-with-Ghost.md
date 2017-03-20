@@ -2,23 +2,14 @@
 
 ## Installation
 
-### The short way
-```
-git clone git@github.com:TryGhost/Ghost.git
-npm run init
-```
-
-### The long way
-
-```
-git clone git@github.com:TryGhost/Ghost.git
-npm install -g knex-migrator grunt-cli ember-cli
-npm install
-grunt init
-knex-migrator init
-```
-
-
+<pre>
+<b>git clone git@github.com:TryGhost/Ghost.git ghost</b>
+    Download the Ghost code base
+<b>cd ghost</b>
+    Navigate to the downloaded code base
+<b>npm run init</b>
+    Short command for: npm install -g knex-migrator ember-cli grunt-cli && npm install && grunt init
+</pre>
 
 ## Start and build Ghost
 
