@@ -99,3 +99,7 @@ This requires you to navigate to `core/client`.
 ```
 ember test
 ```
+
+## Git Workflow
+
+See https://github.com/TryGhost/Ghost/wiki/Git-workflow.
