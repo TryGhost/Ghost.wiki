@@ -12,7 +12,7 @@ Here's a quick list of the most useful pages:
 
 **For contributors:**
 
-* [Install & Dev Tools Guide (WIP)](wiki/https://github.com/TryGhost/Ghost/wiki/Working-with-Ghost)
+* [Install & Dev Tools Guide (WIP)](wiki/Working-with-Ghost)
 * [Contributing Guide](https://github.com/TryGhost/Ghost/blob/master/.github/CONTRIBUTING.md)
 * [Code standards](wiki/Code-standards) 
 * [Git workflow](wiki/Git-workflow)
