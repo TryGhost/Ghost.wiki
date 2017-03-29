@@ -117,6 +117,20 @@ We have a `yarn.lock` file in the repository that is used on Travis for CI tests
 
 ## Testing
 
-### Tests overview
+### Commands
 
-### Useful commands
+Client tests are always run by initiating a variation of `ember test ...` inside the `core/client` directory. The available params in order of usefulness from low to high...
+
+- `ember test` - this is what Travis runs, it will run all of the tests in Chrome/Firefox sequentially then exit. There will be a _lot_ of log output in the console and the browsers won't stay open for you to view what tests have/haven't passed so it's not particularly useful for local development
+- `ember test --server` (or `-s`) - similar to `ember test` in that it will run all tests but it differs significantly in that Chrome and Firefox will run in parallel and will not quit once the tests finish but instead stay open waiting for file changes which will trigger the tests to re-run
+- `ember test -f 'gh-my-component'` - will only run tests where the `describe()` or `it()` text matches the supplied argument - watch out, it's case-sensitive!
+- `ember test --launch=chrome` - will only open Chrome rather than Chrome+Firefox, useful to keep system resources under control 
+- `ember test -s -f 'Acceptance: Settings - General' --launch=chrome` - the typical test command to use when doing local development, it will only run the tests you're interested in to keep the test cycle fast, it will re-run on any file changes, and it only opens Chrome so you don't have two automated browsers bringing your laptop to it's knees
+
+#### Testing Tips
+
+Any time you use the `--server` argument you are free to use the web interface in the opened browsers to limit the tests which are being run. It's possible to drill down to a group of tests by clicking on the title links, or a single test by clicking the `>` arrow to the right of each test.
+
+One thing that can be useful is to open the web inspector and following the Console tab whilst the tests are running - sometimes you will get a more useful error there than is shown in the web interface, or if you have added `console.log` statements they can help highlight the test behaviour you're working on.
+
+It can also be useful to [enable Mirage logs](https://github.com/TryGhost/Ghost-Admin/blob/master/mirage/config.js#L39) whilst testing, this will output every handled request and the return value in the web inspector console tab - this is very convenient because there won't be anything in the Network tab during tests as every request is mocked.
