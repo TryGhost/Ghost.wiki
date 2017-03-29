@@ -70,9 +70,40 @@ When rebasing a feature branch it's possible you'll get conflicts on `yarn.lock`
 
 That ensures that we're not introducing weird edge cases because we let `yarn` auto-generate the lockfile rather than trying to manually merge potentially incompatible changes.
 
-### Running Ghost and making client changes
+### Making client changes
 
-### Reviewing PRs
+Making changes to the client isn't too dissimilar to making changes to Ghost itself, it helps to have multiple terminal tabs open so that you can run `grunt dev` in one and continue to use `git` or other commands in the other.
+
+In the first tab:
+1. Ensure you're in the root of your ghost directory
+1. Run `grunt dev` - this starts Ghost in development mode and also starts `ember-cli` watching the client files to rebuild any time a client file is changed
+1. Wait until you see something like `Build successful - 18858ms.` in the output - if it's been a while since you last ran `grunt dev` this might take some time, possibly 1min+ on a completely fresh install
+1. Open the admin area in a browser, this will typically be at http://localhost:2368/ghost/
+
+You can now edit any `core/client/*` files in your editor of choice, any change to a file will kick off an automatic rebuild, if you're watching the `grunt dev` output you will see something like this:
+
+```
+file changed components/gh-publishmenu-draft.js
+
+Build successful - 2468ms.
+
+Slowest Nodes (totalTime => 5% )              | Total (avg)         
+----------------------------------------------+---------------------
+AssetRewrite (1)                              | 1248ms              
+PostcssCompiler (2)                           | 171ms (85 ms)       
+Fingerprint (1)                               | 152ms               
+SourceMapConcat: Concat: Vendor /asset... (1) | 128ms 
+```
+
+This will work for nearly every js/hbs/css/asset file, even changes to files in `node_modules` will be picked up which is useful when debugging addons. After the rebuilds finished you will need to manually refresh the browser to see changes but this should soon be automatic.
+
+You can typically leave `grunt dev` running for as long as you are working - if you experience issues with it crashing *please* mention it on slack or raise an issue including the error log and anything you can remember doing when it died.
+
+To stop the development server press <kbd>Ctrl-C</kbd> _once_ in the tab where `grunt dev` is running, it will sometimes take a second or two to shut down whilst `ember-cli` does some cleanup in the background.
+
+There is one file that won't rebuild and will need `grunt dev` to be stopped and restarted:
+
+- `ember-cli-build.js` - this is what configures the `ember-cli` build pipeline, it's not edited regularly but if it is you'll need to hit <kbd>Ctrl-C</kbd> in your `grunt dev` tab then run `grunt dev` again.
 
 ### Managing dependencies
 
