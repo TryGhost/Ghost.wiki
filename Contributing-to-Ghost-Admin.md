@@ -56,6 +56,8 @@ If you were working on a feature branch you'll probably want to rebase it now so
 1. `git checkout <feature-branch>`
 1. `git rebase master`
 
+#### yarn.lock conflicts
+
 It's possible you'll get conflicts on `yarn.lock` because there were dependency changes in both `master` and your `<feature-branch>`. I find the best way to resolve these is to work through the following:
 
 1. Note what dependencies have changed in `package.json` (for this example say dev dep `dev-1` was added and dev dep `dev-2` was removed)
