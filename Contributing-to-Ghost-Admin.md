@@ -133,4 +133,4 @@ Any time you use the `--server` argument you are free to use the web interface i
 
 One thing that can be useful is to open the web inspector and following the Console tab whilst the tests are running - sometimes you will get a more useful error there than is shown in the web interface, or if you have added `console.log` statements they can help highlight the test behaviour you're working on.
 
-It can also be useful to [enable Mirage logs](https://github.com/TryGhost/Ghost-Admin/blob/master/mirage/config.js#L39) whilst testing, this will output every handled request and the return value in the web inspector console tab - this is very convenient because there won't be anything in the Network tab during tests as every request is mocked.
+It can also be helpful to [enable Mirage logs](https://github.com/TryGhost/Ghost-Admin/blob/master/mirage/config.js#L39) whilst testing, this will output every handled request and the return value in the web inspector console tab - this is very useful as there won't be anything in the Network tab during tests because every request is mocked and handled by [ember-cli-mirage](http://www.ember-cli-mirage.com).
