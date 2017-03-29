@@ -46,6 +46,30 @@ We use git submodules to manage Ghost's sub-projects such as Ghost-Admin and Cas
 
 ### Getting up to date with master
 
+Most of the time when you're getting started with development for the day you'll want to ensure that you're working on top of the latest client code. The typical workflow for this is to switch to the `master` branch and pull in changes before making sure you have the latest dependencies installed...
+
+1. `git checkout master`
+1. `git pull upstream master`
+1. `yarn install`
+1. `bower install`
+
+If you were working on a feature branch you'll probably want to rebase it now so that you're working on top of the latest code rather than staying at the point in time you originally created your branch:
+
+1. `git checkout <feature-branch>`
+1. `git rebase master`
+
+It's possible you'll get conflicts on `yarn.lock` because there were dependency changes in both `master` and your `<feature-branch>`. I find the best way to resolve these is to work through the following:
+
+1. Note what dependencies have changed in `package.json` (for this example say dev dep `dev-1` was added and dev dep `dev-2` was removed)
+1. `git reset HEAD package.json yarn.lock` - unstage the files
+1. `git checkout -- package.json yarn.lock` - remove local changes
+1. `yarn add dev-1 -D` - re-adds the dependency and updates yarn.lock
+1. `yarn remove dev-2` - removes the dependency and updates yarn.lock
+1. `git add package.json yarn.lock` - re-stage the changes
+1. `git rebase --continue` - continue with the rebase
+
+That ensures that we're not introducing weird edge cases by letting `yarn` auto-generate the lockfile rather than trying to merge in potentially incompatible changes.
+
 ### Running Ghost and making client changes
 
 ### Reviewing PRs
