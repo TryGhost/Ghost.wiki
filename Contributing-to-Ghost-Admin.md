@@ -22,7 +22,7 @@ If you already have these installed it's worth running these commands again as i
 We use git submodules to manage Ghost's sub-projects such as Ghost-Admin and Casper. The [`npm run init` command](https://github.com/TryGhost/Ghost/wiki/Working-with-Ghost#installation) that is run as part of the Ghost installation will set this up for you but there are a few of things that make it slightly different to the typical single-project git workflow...
 
 1. Treat `core/client` as if it is a clone of the Ghost-Admin repository, it will (mostly) behave as though it's a separate git repository
-1. After the initial installation you will want to configure your fork so that you can make PRs and do all that fun git stuff
+1. After the initial Ghost installation you will want to configure `client/client` repo so that you can make PRs and do all that fun git stuff
     1. Ensure you have forked [Ghost-Admin]() and you know your fork's git location (eg. `git@github.com:<username>/Ghost-Admin.git`)
     1. `cd core/client`
     1. `git remote rename origin upstream`
