@@ -1,6 +1,4 @@
-# Contributing to Ghost-Admin (our ember.js admin client)
-
-This guide is about day-to-day development of [Ghost-Admin](https://github.com/TryGhost/Ghost-Admin) that can be found in your local Ghost install at `core/client` after following the normal [Ghost installation instructions](https://github.com/TryGhost/Ghost/wiki/Working-with-Ghost#installation)
+This guide is about day-to-day development of [Ghost-Admin](https://github.com/TryGhost/Ghost-Admin) (our ember.js admin client) that can be found in your local Ghost install at `core/client` after following the normal [Ghost installation instructions](https://github.com/TryGhost/Ghost/wiki/Working-with-Ghost#installation)
 
 ### Pre-requisites
 
