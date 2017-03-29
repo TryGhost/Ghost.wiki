@@ -11,7 +11,7 @@ If you already have these installed it's worth running these commands again as i
 
 <sub>_**Note:** if you've switched to using `yarn` instead of `npm` replace all instances of `npm install -g` in the commands with `yarn global add`_</sub>
 
-**Watchman**
+#### Watchman
 
 `ember-cli` will make use of `watchman` if it's available, this dependency isn't strictly necessary but it does speed things up and helps ensure that file changes are picked up reliably.
 
