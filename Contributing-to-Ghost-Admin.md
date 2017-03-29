@@ -68,11 +68,21 @@ When rebasing a feature branch it's possible you'll get conflicts on `yarn.lock`
 1. `git add package.json yarn.lock` - re-stage the changes
 1. `git rebase --continue` - continue with the rebase
 
-That ensures that we're not introducing weird edge cases because we let `yarn` auto-generate the lockfile rather than trying to manually merge in potentially incompatible changes.
+That ensures that we're not introducing weird edge cases because we let `yarn` auto-generate the lockfile rather than trying to manually merge potentially incompatible changes.
 
 ### Running Ghost and making client changes
 
 ### Reviewing PRs
+
+### Managing dependencies
+
+We have a `yarn.lock` file in the repository that is used on Travis for CI tests and by core team members. As such if you are adding/removing/changing dependencies you *always* need to use the corresponding `yarn` commands to ensure that the lockfile is updated and Travis/team mates will have the correct dependencies installed.
+
+- Adding dependencies: `yarn add some-package -D` (all Ghost-Admin deps will be `devDependencies`)
+- Removing dependencies: `yarn remove some-package`
+  - Note that removing the package from `package.json` manually then running `yarn install` will *not* fully remove the dependency from `yarn.lock`
+- Updating dependencies: `yarn add some-package -D --exact`
+
 
 ## Testing
 
