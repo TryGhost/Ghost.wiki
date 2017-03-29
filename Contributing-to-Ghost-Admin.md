@@ -58,7 +58,7 @@ If you were working on a feature branch you'll probably want to rebase it now so
 
 #### yarn.lock conflicts
 
-It's possible you'll get conflicts on `yarn.lock` because there were dependency changes in both `master` and your `<feature-branch>`. I find the best way to resolve these is to work through the following:
+When rebasing a feature branch it's possible you'll get conflicts on `yarn.lock` because there were dependency changes in both `master` and `<feature-branch>`. I find the best way to resolve these is to work through the following:
 
 1. Note what dependencies have changed in `package.json` (for this example say dev dep `dev-1` was added and dev dep `dev-2` was removed)
 1. `git reset HEAD package.json yarn.lock` - unstage the files
@@ -68,7 +68,7 @@ It's possible you'll get conflicts on `yarn.lock` because there were dependency 
 1. `git add package.json yarn.lock` - re-stage the changes
 1. `git rebase --continue` - continue with the rebase
 
-That ensures that we're not introducing weird edge cases by letting `yarn` auto-generate the lockfile rather than trying to merge in potentially incompatible changes.
+That ensures that we're not introducing weird edge cases because we let `yarn` auto-generate the lockfile rather than trying to manually merge in potentially incompatible changes.
 
 ### Running Ghost and making client changes
 
