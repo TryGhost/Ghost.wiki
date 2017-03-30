@@ -19,11 +19,11 @@ If you already have these installed it's worth running these commands again as i
 
 ### Git setup
 
-We use git submodules to manage Ghost's sub-projects such as Ghost-Admin and Casper. The [`npm run init` command](https://github.com/TryGhost/Ghost/wiki/Working-with-Ghost#installation) that is run as part of the Ghost installation will set this up for you but there are a few of things that make it slightly different to the typical single-project git workflow...
+We use git submodules to manage Ghost's sub-projects such as Ghost-Admin and Casper. The [`npm run init` command](https://github.com/TryGhost/Ghost/wiki/Working-with-Ghost#installation) that is run as part of the Ghost installation will set this up for you but there are a few things that make it slightly different to the typical single-project git workflow...
 
 1. Treat `core/client` as if it is a clone of the Ghost-Admin repository, it will (mostly) behave as though it's a separate git repository
 1. After the initial Ghost installation you will want to configure your `core/client` repo so that you can make PRs and do all that fun git stuff
-    1. Ensure you have forked [Ghost-Admin]() and you know your fork's git location (eg. `git@github.com:<username>/Ghost-Admin.git`)
+    1. Ensure you have forked [Ghost-Admin](https://github.com/TryGhost/Ghost-Admin) and you know your fork's git location (eg. `git@github.com:<username>/Ghost-Admin.git`)
     1. `cd core/client`
     1. `git remote rename origin upstream`
     1. `git remote set-url upstream git@github.com:TryGhost/Ghost-Admin.git`
@@ -48,13 +48,15 @@ Most of the time when you're getting started with development for the day you'll
 
 1. `git checkout master`
 1. `git pull upstream master`
-1. `yarn install`
+1. `npm install`
 1. `bower install`
 
 If you were working on a feature branch you'll probably want to rebase it now so that you're working on top of the latest code rather than staying at the point in time you originally created your branch:
 
 1. `git checkout <feature-branch>`
 1. `git rebase master`
+
+<sub>_**Note:** you really do want to use `rebase` and not `merge`!_</sub>
 
 #### yarn.lock conflicts
 
@@ -97,7 +99,7 @@ SourceMapConcat: Concat: Vendor /asset... (1) | 128ms
 
 This will work for nearly every js/hbs/css/asset file, even changes to files in `node_modules` will be picked up which is useful when debugging addons. After the rebuilds finished you will need to manually refresh the browser to see changes but this should soon be automatic.
 
-You can typically leave `grunt dev` running for as long as you are working - if you experience issues with it crashing *please* mention it on slack or raise an issue including the error log and anything you can remember doing when it died.
+You can typically leave `grunt dev` running for as long as you are working - if you experience issues with it crashing *please* mention it on [slack](https://slack.ghost.org) or [raise an issue](https://github.com/TryGhost/Ghost/issues/new) including the error log and anything you can remember doing when it died.
 
 To stop the development server press <kbd>Ctrl-C</kbd> _once_ in the tab where `grunt dev` is running, it will sometimes take a second or two to shut down whilst `ember-cli` does some cleanup in the background.
 
