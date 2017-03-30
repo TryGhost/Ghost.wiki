@@ -56,21 +56,8 @@ If you were working on a feature branch you'll probably want to rebase it now so
 1. `git checkout <feature-branch>`
 1. `git rebase master`
 
-<sub>_**Note:** you really do want to use `rebase` and not `merge`!_</sub>
-
-#### yarn.lock conflicts
-
-When rebasing a feature branch it's possible you'll get conflicts on `yarn.lock` because there were dependency changes in both `master` and `<feature-branch>`. I find the best way to resolve these is to work through the following:
-
-1. Note what dependencies have changed in `package.json` (for this example say dev dep `dev-1` was added and dev dep `dev-2` was removed)
-1. `git reset HEAD package.json yarn.lock` - unstage the files
-1. `git checkout -- package.json yarn.lock` - remove local changes
-1. `yarn add dev-1 -D` - re-adds the dependency and updates yarn.lock
-1. `yarn remove dev-2` - removes the dependency and updates yarn.lock
-1. `git add package.json yarn.lock` - re-stage the changes
-1. `git rebase --continue` - continue with the rebase
-
-That ensures that we're not introducing weird edge cases because we let `yarn` auto-generate the lockfile rather than trying to manually merge potentially incompatible changes.
+<sub>_**Note:** you really do want to use `rebase` and not `merge`!_</sub><br>
+<sub>_**yarn.lock conflicts?** check the [yarn.lock conflict resolution guide](#yarnlock-conflicts)_</sub>
 
 ### Making client changes
 
@@ -116,6 +103,19 @@ We have a `yarn.lock` file in the repository that is used on Travis for CI tests
   - Note that removing the package from `package.json` manually then running `yarn install` will *not* fully remove the dependency from `yarn.lock`
 - Updating dependencies: `yarn add some-package -D --exact`
 
+#### yarn.lock conflicts
+
+When rebasing a feature branch it's possible you'll get conflicts on `yarn.lock` because there were dependency changes in both `master` and `<feature-branch>`. I find the best way to resolve these is to work through the following:
+
+1. Note what dependencies have changed in `package.json` (for this example say dev dep `dev-1` was added and dev dep `dev-2` was removed)
+1. `git reset HEAD package.json yarn.lock` - unstage the files
+1. `git checkout -- package.json yarn.lock` - remove local changes
+1. `yarn add dev-1 -D` - re-adds the dependency and updates yarn.lock
+1. `yarn remove dev-2` - removes the dependency and updates yarn.lock
+1. `git add package.json yarn.lock` - re-stage the changes
+1. `git rebase --continue` - continue with the rebase
+
+That ensures that we're not introducing weird edge cases because we let `yarn` auto-generate the lockfile rather than trying to manually merge potentially incompatible changes.
 
 ## Testing
 
