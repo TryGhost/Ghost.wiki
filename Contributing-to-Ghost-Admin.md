@@ -119,7 +119,30 @@ That ensures that we're not introducing weird edge cases because we let `yarn` a
 
 ## Testing
 
-### Commands
+### Testing whilst developing
+
+Any time you have `grunt dev` running the client tests will be available at http://localhost:4200/tests
+
+When loading the tests url all of the tests will run in your current browser and the tests will re-run any time a client file is changed.
+
+You can click on the test group title links to run only certain tests or use the individual `>` links to run a single test. You can also modify the `?grep=...` query param to limit tests in the same way as the `ember test -f '...'` command mentioned below.
+
+#### Testing Tips
+
+Opening the web inspector and following the Console tab whilst the tests are running can be useful - sometimes you will get a more useful error there than is shown in the web interface, or if you have added `console.log` statements they can help highlight the test behaviour you're working on.
+
+It can be helpful to [enable Mirage logs](https://github.com/TryGhost/Ghost-Admin/blob/master/mirage/config.js#L39) whilst testing, this will output every handled request and the return value in the web inspector console tab - this is very useful as there won't be anything in the Network tab during tests because every request is mocked and handled by [ember-cli-mirage](http://www.ember-cli-mirage.com).
+
+When working on acceptance tests it's possible to pause the tests running in the browser so that you can visually inspect the screen and use the normal web inspector `Inspect element` and console techniques for examining the current app state. To initiate the pause, find the point in the acceptance test that you want to stop and add the following lines:
+
+```
+this.timeout(0);
+return pauseTest();
+```
+
+If you are running tests from the CLI and pass the `--server` argument you are free to use the web interface in the opened browsers to limit the tests which are being run in the same way as mentioned above when using http://localhost:4200/tests
+
+### CLI Commands
 
 Client tests are always run by initiating a variation of `ember test ...` inside the `core/client` directory. The available params in order of usefulness from low to high...
 
@@ -127,12 +150,8 @@ Client tests are always run by initiating a variation of `ember test ...` inside
 - `ember test --server` (or `-s`) - similar to `ember test` in that it will run all tests but it differs significantly in that Chrome and Firefox will run in parallel and will not quit once the tests finish but instead stay open waiting for file changes which will trigger the tests to re-run
 - `ember test -f 'gh-my-component'` - will only run tests where the `describe()` or `it()` text matches the supplied argument - watch out, it's case-sensitive!
 - `ember test --launch=chrome` - will only open Chrome rather than Chrome+Firefox, useful to keep system resources under control 
-- `ember test -s -f 'Acceptance: Settings - General' --launch=chrome` - the typical test command to use when doing local development, it will only run the tests you're interested in to keep the test cycle fast, it will re-run on any file changes, and it only opens Chrome so you don't have two automated browsers bringing your laptop to it's knees
+- `ember test -s -f 'Acceptance: Settings - General' --launch=chrome` - the typical test command to use when doing local development, it will only run the tests you're interested in to keep the test cycle fast, it will re-run on any file changes, and it only opens Chrome so you don't have two automated browsers bringing your laptop to it's knees.
 
-#### Testing Tips
+#### Admin not loading with `TypeError: Cannot read property 'tagName' of undefined`
 
-Any time you use the `--server` argument you are free to use the web interface in the opened browsers to limit the tests which are being run. It's possible to drill down to a group of tests by clicking on the title links, or a single test by clicking the `>` arrow to the right of each test.
-
-One thing that can be useful is to open the web inspector and following the Console tab whilst the tests are running - sometimes you will get a more useful error there than is shown in the web interface, or if you have added `console.log` statements they can help highlight the test behaviour you're working on.
-
-It can also be helpful to [enable Mirage logs](https://github.com/TryGhost/Ghost-Admin/blob/master/mirage/config.js#L39) whilst testing, this will output every handled request and the return value in the web inspector console tab - this is very useful as there won't be anything in the Network tab during tests because every request is mocked and handled by [ember-cli-mirage](http://www.ember-cli-mirage.com).
+If you are using `ember test` commands you will **not** be able to use `grunt dev` at the same time - `ember test` will generate test-specific files that will result in a blank screen and the above error message in the web inspector console when you try to access your admin area. After running `ember test` you will need to start `grunt dev` or `grunt build` and wait for the "Build successful" line before the admin is usable again.
