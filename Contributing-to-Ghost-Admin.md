@@ -27,7 +27,7 @@ We use git submodules to manage Ghost's sub-projects such as Ghost-Admin and Cas
     1. `cd core/client`
     1. `git remote rename origin upstream`
     1. `git remote set-url upstream git@github.com:TryGhost/Ghost-Admin.git`
-    1. `git remote add git@github.com:<username>/Ghost-Admin.git origin`
+    1. `git remote add origin git@github.com:<username>/Ghost-Admin.git`
     1. `git remote --verbose` should now output something like this:
 
         ```
