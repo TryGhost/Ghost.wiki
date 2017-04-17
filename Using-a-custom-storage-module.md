@@ -117,6 +117,7 @@ More documentation on this coming soon, in the meantime, check out these example
 - [ghost-imgur](https://github.com/wrenth04/ghost-imgur) saves to [Imgur](http://imgur.com/)
 - [google-cloud-storage](https://github.com/thombuchi/ghost-google-cloud-storage)
 - [ghost-oss-store](https://github.com/MT-Libraries/ghost-oss-store) saves to [Aliyun OSS](https://www.aliyun.com/product/oss)
+- [ghost-b2](https://github.com/martiendt/ghost-storage-adapter-b2)
 
 ## Planned Changes
 
