@@ -69,15 +69,6 @@ Changing it to `MySQL` requires you to add:
 
 The default `encoding` is `utf8mb4`.
 
-### Auth strategy
-By default Ghost uses remote authentication. Alternatively you can tell Ghost to use the local password authentication, which won't talk to the OAuth service.
-
-```
-"auth": {
-    "type": "password"
-}
-```
-
 ## Testing
 
 ### server
