@@ -49,7 +49,7 @@ We are using [knex-migrator](https://github.com/TryGhost/knex-migrator) to initi
 ## Configuration
 By default, you don't have to change any configuration. But it's good to know what you can change.
 If you want to change anything, please create a `config.development.json` file in your Ghost root. 
-You can find all configuration files in `core/config`. You can override any config except of the `overrides.json`.
+You can find all configuration files in `core/server/config`. You can override any config except of the `overrides.json`.
 
 ### Database
 Ghost supports `MySQL` and `sqlite3`. `sqlite3` is default for development.
