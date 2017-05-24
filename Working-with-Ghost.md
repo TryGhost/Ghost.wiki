@@ -7,9 +7,9 @@
     download the Ghost code base
 <b>cd ghost</b>
     navigate to the downloaded code base
-<b>npm run init</b>
+<b>yarn run init</b>
     a script for the following commands: 
-    npm install -g knex-migrator ember-cli grunt-cli && npm install && grunt init
+    yarn install -g knex-migrator ember-cli grunt-cli && yarn install && grunt init
 </pre>
 
 ## Start and build Ghost
