@@ -1,5 +1,3 @@
-#### Welcome to the Ghost Github wiki! 
-
 **The wiki contains mostly feature specs.**
 
 If you are looking for Ghost documentation, please visit https://docs.ghost.org.
