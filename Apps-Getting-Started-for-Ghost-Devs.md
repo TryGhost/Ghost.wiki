@@ -127,6 +127,9 @@ Once added, restart Ghost and your app will be installed & loaded.
 
 ### Changelog
 
+0.0.3
+- Rename proxy object to this.ghost
+
 0.0.2
 - Removed `.App` from boilerplate signature
 - Added new filter syntax inc using `deregister` instead of `unregister`
