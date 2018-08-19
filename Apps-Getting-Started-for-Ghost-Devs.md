@@ -2,7 +2,7 @@ This guide is a description of the set of APIs and tools which are currently in 
 
 ----
 
-**Note:** This has been updated for Ghost-App 0.0.2 - breaking changes 
+**Note:** This has been updated for Ghost-App 0.0.3 - breaking changes 
 
 ----
 
